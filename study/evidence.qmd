@@ -1,0 +1,224 @@
+---
+title: "Computational methods and evidence"
+subtitle: "Source measurements, figure inputs and local rendering"
+format:
+  html:
+    toc: true
+    css: style.css
+execute:
+  enabled: false
+---
+
+[Study home](index.html) · [Scientific report](report.html) · [Interactive genomic atlas](#synteny-atlas) · [Research roadmap](roadmap.html) · [Bibliography](references.bib)
+
+## Reproduce the report
+
+The HTML pages, images, Javascript and data form one portable directory. Copy the entire study directory to the static-site root to preserve navigation. To rebuild the two reports in that directory with Quarto, use:
+
+```bash
+quarto render report.qmd --to html
+quarto render evidence.qmd --to html
+```
+
+The landing page uses plain HTML and the shared stylesheet. To inspect the release locally, run `python3 -m http.server 8000` in the same directory and open `http://localhost:8000/`. Rendering reads the supplied results; it does not launch inference. [Report source](report.qmd) · [Evidence guide source](evidence.qmd) · [Stylesheet](style.css)
+
+## Genome and gene evidence
+
+| Topic | Inputs and measurements |
+|---|---|
+| Assemblies | [Versioned accessions, NCBI links, working taxonomy and FASTA hashes](data/genomes.tsv) · [Bakta statistics and audit status](data/bakta.tsv) |
+| Genomic similarity | [120 pairs with directions and coverage](data/pairwise_method_comparison.tsv) · [Descriptive statistics](data/method_statistics.tsv) |
+| Species framework | [Primary ML tree](data/marker19_primary.nwk) · [Filtered sensitivity tree](data/marker19_sensitivity.nwk) · [Marker preparation code](code/prepare_marker_sensitivity19.py) |
+| Communication | [Reviewed pairs](data/qs_locus_pairs_reviewed.tsv) · [Start-site review](data/translation_start_comparison.tsv) · [Sequence identifiers](data/phylogeny_metadata.tsv) · [LuxI tree](data/luxi33.treefile) · [LuxR tree](data/luxr43.treefile) · [Species comparisons](data/species_vs_qs_concordance.tsv) |
+| Biosynthesis | [Detector intersections](data/region-overlap.tsv) · [Reviewed gene evidence](data/biosynthetic_gene_identity19.tsv) · [Genome–pathway matrix](data/pathway_by_genome19.tsv) · [GECCO-only assessments](data/gecco_only_candidate_evidence.tsv) |
+| Spatial association | [Repertoire inventory](data/genome_repertoire.tsv) · [Within-contig distances](data/qs_pathway_distances.tsv) · [Display windows](data/windows.tsv) · [Genes](data/window_genes.tsv) · [Regions](data/window_regions.tsv) |
+| Phenazine evolution | [Focal split supports](data/focal_splits.tsv) · [Core tree](data/phenazine-core.nwk) · [Experimental reference-site correspondence](data/B25_reference_sites.tsv) |
+| Regulatory architecture | [Reference experiments](data/regulatory_region_evidence.tsv) · [Interval normalization](data/interval_comparison.tsv) · [440-column alignment](data/spacer14_aligned.fna) · [Landmarks](data/reference_landmark_comparison.tsv) · [PhzR domain](data/PhzR_domain_comparison.tsv) |
+| Distance comparisons | [Pairwise measurements](data/pairwise_comparison.tsv) · [Alignment sensitivity](data/tree_distance_agreement.tsv) · [Modifier and leave-one-out subsets](data/tree_distance_sensitivity.tsv) |
+
+“Supported” refers to the stated sequence or neighborhood claim. “Partial” identifies incomplete correspondence. “Ambiguous” retains competing or inconclusive assignments. “Non-detected” applies to the defined screen and input assembly. “Unassessed” identifies a comparison without applicable evidence. The accessory block is a conserved neighborhood of unresolved biochemical function. Aggregating broad biosynthetic classes and named subfamilies can double-count loci.
+
+The type-strain comparisons retain the [ranked dDDH estimates and confidence intervals](data/tygs-closest-types.tsv) and the [submitted-genome pairs](data/tygs-submitted-pairs.tsv). For QS homology, the [published locus mappings](data/published-locus-mappings.tsv) and [RefAHL accession mapping](data/refahl-reference-mapping.tsv) distinguish named reference experiments from in-panel annotations. [Core topology comparisons](data/core-comparisons.tsv) and the [B25 exclusion analysis](data/core-sensitivity.tsv) document the sensitivity results.
+
+## Synteny atlas
+
+The HTML maps carry their own interactive Javascript. The PDF versions preserve the approved clinker layout. For the phenazine locus, the complementary gggenomes vector is the original pilot view. The remaining static maps use the refined layouts. The identity scale is 88–100% for phenazines and 40–100% for secondary comparisons.
+
+| Biological comparison | Interactive clinker | Static clinker | gggenomes | Similarity evidence |
+|---|---|---|---|---|
+| PhzIR–phenazine | [Explore](assets/phenazine-clinker.html) | [PDF](assets/phenazine-clinker.pdf) | [SVG](assets/phenazine-gggenomes.svg) | [Aligned counterparts](data/phenazine-links.tsv) |
+| PrnABCD | [Explore](assets/pyrrolnitrin-clinker.html) | [PDF](assets/pyrrolnitrin-clinker.pdf) | [SVG](assets/pyrrolnitrin-gggenomes.svg) | [Aligned counterparts](data/pyrrolnitrin-links.tsv) |
+| DarABC and regulators | [Explore](assets/resorcinol-clinker.html) | [PDF](assets/resorcinol-clinker.pdf) | [SVG](assets/resorcinol-gggenomes.svg) | [Aligned counterparts](data/resorcinol-links.tsv) |
+| Pdm-like and orfamide | [Explore](assets/lipopeptide-clinker.html) | [PDF](assets/lipopeptide-clinker.pdf) | [SVG](assets/lipopeptide-gggenomes.svg) | [Aligned counterparts](data/lipopeptide-links.tsv) |
+| B25 hybrid and reference | [Explore](assets/hybrid-clinker.html) | [PDF](assets/hybrid-clinker.pdf) | [SVG](assets/hybrid-gggenomes.svg) | [Aligned counterparts](data/hybrid-links.tsv) |
+| Conserved five-protein block | [Explore](assets/accessory-clinker.html) | [PDF](assets/accessory-clinker.pdf) | [SVG](assets/accessory-gggenomes.svg) | [Aligned counterparts](data/accessory-links.tsv) |
+
+## Computational workflow and selected commands {#computational-workflow}
+
+The panel grew from 13 genomes at acquisition to 16 for the expanded identity comparison and 19 for the species phylogeny and functional analyses. The examples below follow that progression. Commands are abridged from shell history, run logs or the scripts that constructed the recorded invocations. Shell variables stand for the recorded paths, strain labels or output prefixes; the BLAST output format is given explicitly. Line breaks and shell redirections have been simplified for display. These are representative calls, not a batch script. The [software and database inventory](data/manuscript_software.tsv) gives versions and reference releases.
+
+<details><summary>1. Acquire versioned assemblies and describe their continuity</summary>
+
+NCBI Datasets retrieved the first 13 assemblies by accession, including annotations and sequence reports. SeqKit measured the genomic FASTAs. Sequence count and N50 describe continuity; a single scaffold can still contain internal gaps.
+
+```bash
+datasets download genome accession --inputfile "$accessions" \
+  --include genome,protein,gff3,gbff,seq-report --filename "$archive"
+find data/genomes/panel13_v0.2 -type f -name '*genomic.fna' -print0 |
+  xargs -0 -r seqkit stats -a -T | tee assembly_stats.tsv
+```
+
+</details>
+
+<details><summary>2. Measure genome identity and compare with named type strains</summary>
+
+FastANI and pyANI's BLAST-based ANIb compared all 16 genomes in both directions. Reciprocal means summarize the 120 distinct pairs; directional alignment coverage was retained for interpreting divergent comparisons. The ANIb input directory held the same versioned FASTAs as the FastANI path list.
+
+```bash
+fastANI --ql "$genome_list" --rl "$genome_list" -o "$pairwise" --matrix -t 8
+average_nucleotide_identity.py -i "$anib_inputs" -o "$anib_output" -m ANIb --workers 8
+```
+
+TYGS was a web submission. Round one submitted PA23 and PCL1606; round two submitted PCL1606, PCL1601, B25 and 14D6. The server supplied type-strain comparisons, dDDH estimates with confidence intervals and whole-genome GBDP trees. Interpretation used formula d4 alongside genome identity and marker phylogeny. [Type-strain evidence](data/tygs-closest-types.tsv)
+
+</details>
+
+<details><summary>3. Establish the conserved-marker species framework</summary>
+
+GToTree collected and aligned Gammaproteobacteria markers across the 19 genomes. IQ-TREE fitted a partitioned maximum-likelihood tree with ModelFinder partition merging, bootstrap refinement, 1,000 ultrafast bootstrap replicates and 1,000 SH-aLRT replicates.
+
+```bash
+GToTree -f "$genome_list19" -H Gammaproteobacteria -o "$markers" -N -k -j 4 -n 2
+iqtree -s "$markers/Aligned_SCGs.faa" -p "$markers/run_files/Partitions.txt" \
+  -m MFP+MERGE -rcluster 10 -B 1000 --alrt 1000 --bnni \
+  -T 8 --seed 20261102 --prefix "$marker_tree"
+```
+
+For sensitivity analysis, custom Python code removed one exact duplicate marker and blocks represented in fewer than ten genomes, then rebuilt partition coordinates. The primary and filtered trees were compared through unrooted splits. [Filtering code](code/prepare_marker_sensitivity19.py) · [Filtered tree](data/marker19_sensitivity.nwk)
+
+</details>
+
+<details><summary>4. Standardize gene annotation across assemblies</summary>
+
+Bakta 1.12.2 used its Full 6.0 database and deposited strain metadata. The representative batch call used eight threads and the default assembly treatment. DSM 50083ᵀ was annotated separately with four threads. The resulting proteins and locus tags provided the common identifiers for downstream comparisons.
+
+```bash
+bakta --db "$bakta_db" --output "$out" --prefix "$prefix" \
+  --genus "$genus" --species "$species" --strain "$strain" --threads 8 "$genome"
+```
+
+</details>
+
+<details><summary>5. Screen signaling proteins and distinguish domain architectures</summary>
+
+After screening Bakta names and neighborhoods, HMMER searched each proteome against three Pfam 38.2 profiles. PF00765 identified synthase candidates. The receptor screen required PF03472 and PF00196 on the same protein. A separate diagnostic run used the same search settings with <code>-E 1 --domE 1</code> in place of <code>--cut_ga</code> and wrote separate tables. Only the primary run contributed gathering-threshold domain calls.
+
+```bash
+hmmsearch --noali --cpu 10 --seed 42 --tblout "$targets" --domtblout "$domains" \
+  --cut_ga "$three_profiles" "$proteome"
+```
+
+</details>
+
+<details><summary>6. Assign candidate signaling families using reference proteins and local gene order</summary>
+
+BLASTp compared 33 synthases with the 134 RefAHL records (21 April 2025 release). The recorded search retained alignment coordinates and lengths on both sides. Separate within-panel comparisons of synthases and dual-domain regulators, published locus mappings and conserved flanks informed the family review. A reference's measured AHL product remains an observation in its source organism.
+
+```bash
+blastp -task blastp -query "$synthases" -subject "$refahl" -evalue 1e-5 \
+  -matrix BLOSUM62 -comp_based_stats 2 -seg yes -soft_masking true \
+  -max_target_seqs 134 -num_threads 8 \
+  -outfmt '6 qseqid sseqid pident length mismatch gapopen qstart qend sstart send evalue bitscore qlen slen nident gaps qcovhsp qcovs' \
+  -out "$hits"
+```
+
+</details>
+
+<details><summary>7. Reconstruct and compare synthase and regulator relationships</summary>
+
+MAFFT aligned the 33 LuxI and 43 dual-domain LuxR candidates separately. The shell history records local-pair alignment with 1,000 refinement iterations for both sets. The LuxI example below uses the settings from its IQ-TREE log; the LuxR tree used the same inference options. Matched comparisons used only adjacent partners from the same strains. [Matched-family splits](data/family_concordance.tsv)
+
+```bash
+mafft --localpair --maxiterate 1000 "$synthases" > "$luxi_alignment"
+iqtree3 -s "$luxi_alignment" -st AA -m MFP -B 1000 --alrt 1000 \
+  -T 4 -seed 20261110 -pre "$luxi_tree"
+```
+
+</details>
+
+<details><summary>8. Detect biosynthetic regions with complementary predictors</summary>
+
+antiSMASH 8.0.4 and GECCO 0.11.0 read existing Bakta CDS features. antiSMASH used relaxed detection and KnownClusterBlast, with a 1,000-bp minimum sequence length relevant to 14D6. GECCO used its default prediction thresholds. A Python coordinate comparison retained one-to-many intersections on matching contigs and accounted for the PA23 origin-crossing region. [Region overlaps](data/region-overlap.tsv)
+
+```bash
+antismash --taxon bacteria --genefinding-tool none --hmmdetection-strictness relaxed \
+  --cb-knownclusters --cpus 8 --databases "$antismash_db" --minlength 1000 \
+  --verbose --output-dir "$as_out" --output-basename "$prefix" "$gbff"
+gecco run --genome "$gbff" --cds-feature CDS --jobs 8 --force-tsv --output-dir "$gecco_out"
+```
+
+</details>
+
+<details><summary>9. Review biosynthetic gene identities against competing references</summary>
+
+BLASTp searched each complete proteome against 388 focused reference proteins. A separate comparison searched 23,908 selected proteins against the 39,992-protein background distributed with antiSMASH KnownClusterBlast 4.0 (`knownclusterblast/4.0/proteins.fasta`; SHA-256 `65b9a9bc8700d8fef54b80a2e57d88e7ca8e05f1b57a848bb6a5e8f47a3070b9`), retaining up to 100 targets per query. The background call below illustrates the shared search parameters. In the focused call, the target limit was the number of focused references. HMMER screened selected query and reference proteins separately with 19 targeted Pfam profiles. Curation considered coverage on both proteins, alternative homologs, domains and neighboring genes. [Reviewed gene evidence](data/biosynthetic_gene_identity19.tsv)
+
+```bash
+format='7 qseqid sseqid pident length nident qlen slen qstart qend sstart send evalue bitscore qcovhsp qcovs gaps btop'
+blastp -query "$selected_proteins" -db "$mibig_background" -evalue 1e-5 \
+  -num_threads 8 -seg yes -soft_masking true -comp_based_stats 2 \
+  -max_target_seqs 100 -outfmt "$format" -out "$background_hits"
+hmmsearch --cpu 8 --cut_ga --noali --domtblout "$domains" --tblout "$targets" \
+  -o "$log" "$targeted_profiles" "$selected_proteins"
+```
+
+</details>
+
+<details><summary>10. Compare genomic organization at equivalent loci</summary>
+
+Custom Python selected coordinate-scaled intervals around reviewed genes. Clinker's bundled clustermap.js displayed the oriented genes and curated protein-similarity links. The R script used gggenomes for complementary static maps. The commands are from the refined atlas rendering instructions; <code>$fig</code> represents that atlas's working directory. The [six comparisons](#synteny-atlas) include their underlying link tables.
+
+```bash
+python "$fig/scripts/prepare.py"
+python "$fig/scripts/clinker_pages.py"
+Rscript "$fig/scripts/gggenomes.R"
+```
+
+</details>
+
+<details><summary>11. Compare structural genes, concatenated pathways and regulatory proteins</summary>
+
+Individual proteins were aligned separately. Custom Python joined alignments in gene order and recorded gene boundaries. The example shows an individual alignment and the partitioned inference for the concatenation. Individual trees omitted the partition argument. Comparisons covered PhzA–G, PrnABCD and DarABC, with DarR and DarS examined separately; phenazine relationships were also assessed after excluding B25. Unrooted split comparisons used identical strain sets and retained source-edge support. [Core comparisons](data/core-comparisons.tsv)
+
+```bash
+mafft --amino --localpair --maxiterate 1000 --thread 4 "$protein_fasta" > "$alignment"
+iqtree3 -s "$concatenation" -st AA -m MFP -p "$partitions" \
+  -B 1000 --alrt 1000 --bnni -T 4 -seed 41719 -pre "$core_tree"
+```
+
+</details>
+
+<details><summary>12. Compare homologous regulatory intervals with protein and species histories</summary>
+
+Python and Biopython extracted equivalently oriented upstream intervals and applied a common coding-boundary mask across the 14 loci. The script passed FASTA through standard input to MAFFT and captured the aligned output. The shell redirections below illustrate those streams. A second alignment substituted <code>--globalpair</code> for <code>--localpair</code> to assess alignment sensitivity.
+
+```bash
+mafft --quiet --nuc --localpair --maxiterate 1000 --thread 1 - < "$intervals" > "$alignment"
+```
+
+The Python comparison projected characterized landmarks onto the alignment and used SciPy's Spearman correlation to compare upstream sequence divergence with patristic distances. Whole-panel, modifier-group and leave-one-out summaries retain the shared-strain dependence of the pairwise observations. R tree figures display support on the fitted relationships. [Alignment sensitivity](data/tree_distance_agreement.tsv) · [Subgroup comparisons](data/tree_distance_sensitivity.tsv)
+
+</details>
+
+## Figure provenance
+
+[Figure 5 (PDF)](assets/biosynthetic_diversity_refined.pdf) · [Editable SVG](assets/biosynthetic_diversity_refined.svg) · [600-dpi PNG](assets/biosynthetic_diversity_refined.png). The [plotting script](code/plot_biosynthetic_diversity.py) counts distinct intervals within each detector, supported pathway assignments and [detector overlaps for the 16 block carriers](data/five-protein-detector-overlaps.tsv). From this directory, run `python code/plot_biosynthetic_diversity.py --outdir figures`.
+
+[Presentation figure code](code/report_figures.py) reads the local evidence tables and core Newick. [Species-tree and synteny code](code/species_synteny.py) projects uniquely supported branches and uses only precomputed links for displayed neighbors. Both run with Python, Matplotlib and Biopython:
+
+```bash
+python code/report_figures.py
+python code/species_synteny.py
+```
+
+The [asset/source crosswalk](data/sources.tsv) records repository-relative origins for archived figures, tables and scripts. The remaining approved figures are distributed as rendered vectors or original previews. [ANI plotting code](code/plot_ani_panel16.py), [marker-tree plotting code](code/plot_marker_phylogeny19.R) and its [shared theme](code/phylogeny_theme.R) use the curated tables and tree in `study/data/` and plotting annotations in the repository’s `metadata/` directory. The marker-filtering example requires the original GToTree alignment directory. The release contains the fitted results and selected reusable code, while full genome downloads, annotation directories and search intermediates remain outside the site.

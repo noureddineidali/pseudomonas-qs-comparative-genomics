@@ -1,0 +1,167 @@
+strain	locus	role	start0	end0	strand	native_start	native_end	native_strand	aa	product
+30-84	ILGLCB_05149	flank	0	1218	-1	5750042	5751259	-	405	Major facilitator superfamily (MFS) profile domain-containing protein
+30-84	ILGLCB_05151	phzI	2002	2593	1	5752044	5752634	+	196	Acyl-homoserine-lactone synthase
+30-84	ILGLCB_05152	phzR	2624	3176	-1	5752666	5753217	-	183	Transcriptional regulator
+30-84	ILGLCB_05153	phzA	3780	4272	1	5753822	5754313	+	163	Phenazine biosynthesis protein PhzA
+30-84	ILGLCB_05154	phzB	4297	4789	1	5754339	5754830	+	163	Phenazine biosynthesis protein PhzB
+30-84	ILGLCB_05155	phzC	4812	6015	1	5754854	5756056	+	400	putative phospho-2-dehydro-3-deoxyheptonate aldolase
+30-84	ILGLCB_05156	phzD	6030	6654	1	5756072	5756695	+	207	putative isochorismatase
+30-84	ILGLCB_05157	phzE	6650	8564	1	5756692	5758605	+	637	Anthranilate synthase, phenazine specific
+30-84	ILGLCB_05158	phzF	8566	9403	1	5758608	5759444	+	278	Trans-2,3-dihydro-3-hydroxyanthranilate isomerase
+30-84	ILGLCB_05159	phzG	9399	10068	1	5759441	5760109	+	222	phenazine biosynthesis FMN-dependent oxidase PhzG
+30-84	ILGLCB_05160	phzO	10348	11824	1	5760390	5761865	+	491	4-hydroxyphenylacetate 3-monooxygenase
+30-84	ILGLCB_05161	ggt	12479	14318	1	5762521	5764359	+	612	gamma-glutamyltransferase
+S1Bt23	CIBKDL_05137	phzI	0	591	1	5652162	5652752	+	196	Acyl-homoserine-lactone synthase
+S1Bt23	CIBKDL_05138	phzR	622	1174	-1	5652784	5653335	-	183	Transcriptional regulator
+S1Bt23	CIBKDL_05139	phzA	1778	2270	1	5653940	5654431	+	163	PhzA
+S1Bt23	CIBKDL_05140	phzB	2295	2787	1	5654457	5654948	+	163	Phenazine biosynthesis protein PhzB
+S1Bt23	CIBKDL_05141	phzC	2810	4013	1	5654972	5656174	+	400	putative phospho-2-dehydro-3-deoxyheptonate aldolase
+S1Bt23	CIBKDL_05142	phzD	4028	4652	1	5656190	5656813	+	207	putative isochorismatase
+S1Bt23	CIBKDL_05143	phzE	4648	6562	1	5656810	5658723	+	637	Anthranilate synthase, phenazine specific
+S1Bt23	CIBKDL_05144	phzF	6564	7401	1	5658726	5659562	+	278	Trans-2,3-dihydro-3-hydroxyanthranilate isomerase
+S1Bt23	CIBKDL_05145	phzG	7397	8066	1	5659559	5660227	+	222	phenazine biosynthesis FMN-dependent oxidase PhzG
+S1Bt23	CIBKDL_05146	phzO	8346	9822	1	5660508	5661983	+	491	4-hydroxyphenylacetate 3-monooxygenase
+S1Bt23	CIBKDL_05147	ggt	10652	12314	1	5662814	5664475	+	553	gamma-glutamyltransferase
+ATCC 15926	IGPKBP_05333	flank	0	93	-1	5901012	5901104	-	30	hypothetical protein
+ATCC 15926	IGPKBP_05334	phzI	893	1484	1	5901905	5902495	+	196	Acyl-homoserine-lactone synthase
+ATCC 15926	IGPKBP_05335	phzR	1515	2067	-1	5902527	5903078	-	183	Transcriptional regulator
+ATCC 15926	IGPKBP_05336	phzA	2671	3163	1	5903683	5904174	+	163	Phenazine biosynthesis protein PhzA
+ATCC 15926	IGPKBP_05337	phzB	3188	3680	1	5904200	5904691	+	163	Phenazine biosynthesis protein PhzB
+ATCC 15926	IGPKBP_05338	phzC	3703	4906	1	5904715	5905917	+	400	putative phospho-2-dehydro-3-deoxyheptonate aldolase
+ATCC 15926	IGPKBP_05339	phzD	4921	5545	1	5905933	5906556	+	207	putative isochorismatase
+ATCC 15926	IGPKBP_05340	phzE	5541	7455	1	5906553	5908466	+	637	Anthranilate synthase, phenazine specific
+ATCC 15926	IGPKBP_05341	phzF	7457	8294	1	5908469	5909305	+	278	Trans-2,3-dihydro-3-hydroxyanthranilate isomerase
+ATCC 15926	IGPKBP_05342	phzG	8290	8959	1	5909302	5909970	+	222	phenazine biosynthesis FMN-dependent oxidase PhzG
+ATCC 15926	IGPKBP_05343	phzO	9239	10715	1	5910251	5911726	+	491	4-hydroxyphenylacetate 3-monooxygenase
+ATCC 15926	IGPKBP_05344	ggt	11372	13211	1	5912384	5914222	+	612	gamma-glutamyltransferase
+PA23	PIPJDB_05252	flank	0	1218	-1	5770093	5771310	-	405	Fosmidomycin resistance protein
+PA23	PIPJDB_05254	phzI	1958	2549	1	5772051	5772641	+	196	Acyl-homoserine-lactone synthase
+PA23	PIPJDB_05255	phzR	2580	3306	-1	5772673	5773398	-	241	Transcriptional activator protein PhzR
+PA23	PIPJDB_05256	phzA	3734	4226	1	5773827	5774318	+	163	PhzA
+PA23	PIPJDB_05257	phzB	4254	4746	1	5774347	5774838	+	163	Phenazine biosynthesis protein PhzB
+PA23	PIPJDB_05258	phzC	4769	5972	1	5774862	5776064	+	400	putative phospho-2-dehydro-3-deoxyheptonate aldolase
+PA23	PIPJDB_05259	phzD	5987	6611	1	5776080	5776703	+	207	putative isochorismatase
+PA23	PIPJDB_05260	phzE	6607	8518	1	5776700	5778610	+	636	Anthranilate synthase, phenazine specific
+PA23	PIPJDB_05261	phzF	8520	9357	1	5778613	5779449	+	278	Trans-2,3-dihydro-3-hydroxyanthranilate isomerase
+PA23	PIPJDB_05262	phzG	9353	10022	1	5779446	5780114	+	222	phenazine biosynthesis FMN-dependent oxidase PhzG
+PA23	PIPJDB_05263	phzO	10302	11778	1	5780395	5781870	+	491	4-hydroxyphenylacetate 3-monooxygenase
+PA23	PIPJDB_05264	ggt	12253	14092	1	5782346	5784184	+	612	gamma-glutamyltransferase
+StFRB508	NLKEHL_05139	flank	0	1218	-1	5661089	5662306	-	405	Fosmidomycin resistance protein
+StFRB508	NLKEHL_05141	phzI	1958	2549	1	5663047	5663637	+	196	Acyl-homoserine-lactone synthase
+StFRB508	NLKEHL_05142	phzR	2580	3306	-1	5663669	5664394	-	241	Transcriptional activator protein PhzR
+StFRB508	NLKEHL_05143	phzA	3736	4228	1	5664825	5665316	+	163	PhzA
+StFRB508	NLKEHL_05144	phzB	4254	4746	1	5665343	5665834	+	163	Phenazine biosynthesis protein PhzB
+StFRB508	NLKEHL_05145	phzC	4769	5972	1	5665858	5667060	+	400	putative phospho-2-dehydro-3-deoxyheptonate aldolase
+StFRB508	NLKEHL_05146	phzD	5987	6611	1	5667076	5667699	+	207	putative isochorismatase
+StFRB508	NLKEHL_05147	phzE	6607	8518	1	5667696	5669606	+	636	Anthranilate synthase, phenazine specific
+StFRB508	NLKEHL_05148	phzF	8520	9357	1	5669609	5670445	+	278	Trans-2,3-dihydro-3-hydroxyanthranilate isomerase
+StFRB508	NLKEHL_05149	phzG	9353	10022	1	5670442	5671110	+	222	phenazine biosynthesis FMN-dependent oxidase PhzG
+StFRB508	NLKEHL_05150	phzO	10301	11777	1	5671390	5672865	+	491	4-hydroxyphenylacetate 3-monooxygenase
+StFRB508	NLKEHL_05151	ggt	12235	14074	1	5673324	5675162	+	612	gamma-glutamyltransferase
+DSM 6698	DCIKDJ_05340	flank	0	1218	-1	5917383	5918600	-	405	Fosmidomycin resistance protein
+DSM 6698	DCIKDJ_05342	phzI	1956	2547	1	5919339	5919929	+	196	Acyl-homoserine-lactone synthase
+DSM 6698	DCIKDJ_05343	phzR	2578	3304	-1	5919961	5920686	-	241	Transcriptional activator protein PhzR
+DSM 6698	DCIKDJ_05344	phzA	3733	4225	1	5921116	5921607	+	163	PhzA
+DSM 6698	DCIKDJ_05345	phzB	4251	4743	1	5921634	5922125	+	163	Phenazine biosynthesis protein PhzB
+DSM 6698	DCIKDJ_05346	phzC	4766	5969	1	5922149	5923351	+	400	putative phospho-2-dehydro-3-deoxyheptonate aldolase
+DSM 6698	DCIKDJ_05347	phzD	5984	6608	1	5923367	5923990	+	207	putative isochorismatase
+DSM 6698	DCIKDJ_05348	phzE	6604	8515	1	5923987	5925897	+	636	Anthranilate synthase, phenazine specific
+DSM 6698	DCIKDJ_05349	phzF	8517	9354	1	5925900	5926736	+	278	Trans-2,3-dihydro-3-hydroxyanthranilate isomerase
+DSM 6698	DCIKDJ_05350	phzG	9350	10019	1	5926733	5927401	+	222	phenazine biosynthesis FMN-dependent oxidase PhzG
+DSM 6698	DCIKDJ_05351	phzO	10298	11774	1	5927681	5929156	+	491	4-hydroxyphenylacetate 3-monooxygenase
+DSM 6698	DCIKDJ_05352	ggt	12248	14087	1	5929631	5931469	+	612	gamma-glutamyltransferase
+DSM 19603	OKHJKI_05392	flank	0	1464	1	6001764	6003227	+	487	Amidase domain-containing protein
+DSM 19603	OKHJKI_05394	phzI	1942	2533	1	6003706	6004296	+	196	Acyl-homoserine-lactone synthase
+DSM 19603	OKHJKI_05395	phzR	2564	3290	-1	6004328	6005053	-	241	Transcriptional activator protein PhzR
+DSM 19603	OKHJKI_05396	phzA	3720	4212	1	6005484	6005975	+	163	PhzA
+DSM 19603	OKHJKI_05397	phzB	4238	4730	1	6006002	6006493	+	163	Phenazine biosynthesis protein PhzB
+DSM 19603	OKHJKI_05398	phzC	4753	5956	1	6006517	6007719	+	400	putative phospho-2-dehydro-3-deoxyheptonate aldolase
+DSM 19603	OKHJKI_05399	phzD	5971	6595	1	6007735	6008358	+	207	putative isochorismatase
+DSM 19603	OKHJKI_05400	phzE	6591	8502	1	6008355	6010265	+	636	Anthranilate synthase, phenazine specific
+DSM 19603	OKHJKI_05401	phzF	8504	9341	1	6010268	6011104	+	278	Trans-2,3-dihydro-3-hydroxyanthranilate isomerase
+DSM 19603	OKHJKI_05402	phzG	9337	10006	1	6011101	6011769	+	222	phenazine biosynthesis FMN-dependent oxidase PhzG
+DSM 19603	OKHJKI_05403	phzO	10285	11761	1	6012049	6013524	+	491	4-hydroxyphenylacetate 3-monooxygenase
+DSM 19603	OKHJKI_05404	ggt	12219	14058	1	6013983	6015821	+	612	gamma-glutamyltransferase
+JD37	LALAKC_01109	flank	0	1050	-1	1184369	1185418	+	349	MFS transporter
+JD37	LALAKC_01107	phzI	1790	2381	1	1183038	1183628	-	196	Acyl-homoserine-lactone synthase
+JD37	LALAKC_01106	phzR	2412	3138	-1	1182281	1183006	+	241	Transcriptional activator protein PhzR
+JD37	LALAKC_01105	phzA	3568	4060	1	1181359	1181850	-	163	PhzA
+JD37	LALAKC_01104	phzB	4086	4578	1	1180841	1181332	-	163	Phenazine biosynthesis protein PhzB
+JD37	LALAKC_01103	phzC	4601	5804	1	1179615	1180817	-	400	putative phospho-2-dehydro-3-deoxyheptonate aldolase
+JD37	LALAKC_01102	phzD	5819	6443	1	1178976	1179599	-	207	putative isochorismatase
+JD37	LALAKC_01101	phzE	6439	8350	1	1177069	1178979	-	636	Anthranilate synthase, phenazine specific
+JD37	LALAKC_01100	phzF	8352	9189	1	1176230	1177066	-	278	Trans-2,3-dihydro-3-hydroxyanthranilate isomerase
+JD37	LALAKC_01099	phzG	9185	9854	1	1175565	1176233	-	222	phenazine biosynthesis FMN-dependent oxidase PhzG
+JD37	LALAKC_01098	phzO	10133	11609	1	1173810	1175285	-	491	4-hydroxyphenylacetate 3-monooxygenase
+JD37	LALAKC_01097	ggt	12067	13906	1	1171513	1173351	-	612	gamma-glutamyltransferase
+PCL1391	LHDGDM_05115	flank	0	1218	-1	5755203	5756420	-	405	Fosmidomycin resistance protein
+PCL1391	LHDGDM_05117	phzI	1996	2587	1	5757199	5757789	+	196	Acyl-homoserine-lactone synthase
+PCL1391	LHDGDM_05118	phzR	2635	3187	-1	5757838	5758389	-	183	Transcriptional activator protein PhzR
+PCL1391	LHDGDM_05119	phzA	3794	4286	1	5758997	5759488	+	163	Phenazine biosynthesis protein PhzA
+PCL1391	LHDGDM_05120	phzB	4312	4804	1	5759515	5760006	+	163	Phenazine biosynthesis protein PhzB
+PCL1391	LHDGDM_05121	phzC	4828	6031	1	5760031	5761233	+	400	putative phospho-2-dehydro-3-deoxyheptonate aldolase
+PCL1391	LHDGDM_05122	phzD	6046	6670	1	5761249	5761872	+	207	putative isochorismatase
+PCL1391	LHDGDM_05123	phzE	6666	8580	1	5761869	5763782	+	637	Anthranilate synthase, phenazine specific
+PCL1391	LHDGDM_05124	phzF	8582	9419	1	5763785	5764621	+	278	Trans-2,3-dihydro-3-hydroxyanthranilate isomerase
+PCL1391	LHDGDM_05125	phzG	9415	10084	1	5764618	5765286	+	222	phenazine biosynthesis FMN-dependent oxidase PhzG
+PCL1391	LHDGDM_05126	phzH	10195	12028	1	5765398	5767230	+	610	asparagine synthase (glutamine-hydrolyzing)
+PCL1391	LHDGDM_05127	ggt	12527	14366	1	5767730	5769568	+	612	gamma-glutamyltransferase
+DSM 50083	LDGJBK_05175	flank	0	1218	-1	5724400	5725617	-	405	Major facilitator superfamily (MFS) profile domain-containing protein
+DSM 50083	LDGJBK_05177	phzI	2002	2593	1	5726402	5726992	+	196	Acyl-homoserine-lactone synthase
+DSM 50083	LDGJBK_05178	phzR	2623	3175	-1	5727023	5727574	-	183	Transcriptional regulator
+DSM 50083	LDGJBK_05179	phzA	3778	4270	1	5728178	5728669	+	163	Phenazine biosynthesis protein PhzA
+DSM 50083	LDGJBK_05180	phzB	4296	4788	1	5728696	5729187	+	163	Phenazine biosynthesis protein PhzB
+DSM 50083	LDGJBK_05181	phzC	4810	6013	1	5729210	5730412	+	400	putative phospho-2-dehydro-3-deoxyheptonate aldolase
+DSM 50083	LDGJBK_05182	phzD	6028	6652	1	5730428	5731051	+	207	putative isochorismatase
+DSM 50083	LDGJBK_05183	phzE	6648	8562	1	5731048	5732961	+	637	Anthranilate synthase, phenazine specific
+DSM 50083	LDGJBK_05184	phzF	8564	9401	1	5732964	5733800	+	278	Trans-2,3-dihydro-3-hydroxyanthranilate isomerase
+DSM 50083	LDGJBK_05185	phzG	9397	10066	1	5733797	5734465	+	222	phenazine biosynthesis FMN-dependent oxidase PhzG
+DSM 50083	LDGJBK_05186	phzH	10177	12010	1	5734577	5736409	+	610	asparagine synthase (glutamine-hydrolyzing)
+DSM 50083	LDGJBK_05187	ggt	12314	14153	1	5736714	5738552	+	612	gamma-glutamyltransferase
+DSM 21509	HPHIBN_05340	flank	0	1218	-1	5933757	5934974	-	405	Fosmidomycin resistance protein
+DSM 21509	HPHIBN_05342	phzI	1990	2581	1	5935747	5936337	+	196	Acyl-homoserine-lactone synthase
+DSM 21509	HPHIBN_05343	phzR	2629	3181	-1	5936386	5936937	-	183	Transcriptional regulator
+DSM 21509	HPHIBN_05344	phzA	3787	4279	1	5937544	5938035	+	163	Phenazine biosynthesis protein PhzA
+DSM 21509	HPHIBN_05345	phzB	4305	4797	1	5938062	5938553	+	163	Phenazine biosynthesis protein PhzB
+DSM 21509	HPHIBN_05346	phzC	4821	6024	1	5938578	5939780	+	400	putative phospho-2-dehydro-3-deoxyheptonate aldolase
+DSM 21509	HPHIBN_05347	phzD	6039	6663	1	5939796	5940419	+	207	putative isochorismatase
+DSM 21509	HPHIBN_05348	phzE	6659	8573	1	5940416	5942329	+	637	Anthranilate synthase, phenazine specific
+DSM 21509	HPHIBN_05349	phzF	8575	9412	1	5942332	5943168	+	278	Trans-2,3-dihydro-3-hydroxyanthranilate isomerase
+DSM 21509	HPHIBN_05350	phzG	9408	10077	1	5943165	5943833	+	222	phenazine biosynthesis FMN-dependent oxidase PhzG
+DSM 21509	HPHIBN_05351	phzH	10188	12021	1	5943945	5945777	+	610	asparagine synthase (glutamine-hydrolyzing)
+DSM 21509	HPHIBN_05352	ggt	12520	14359	1	5946277	5948115	+	612	gamma-glutamyltransferase
+PCL1607	BNDGAH_05161	flank	0	1218	-1	5787923	5789140	-	405	Fosmidomycin resistance protein
+PCL1607	BNDGAH_05163	phzI	1996	2587	1	5789919	5790509	+	196	Acyl-homoserine-lactone synthase
+PCL1607	BNDGAH_05164	phzR	2635	3187	-1	5790558	5791109	-	183	Transcriptional activator protein PhzR
+PCL1607	BNDGAH_05165	phzA	3794	4286	1	5791717	5792208	+	163	Phenazine biosynthesis protein PhzA
+PCL1607	BNDGAH_05166	phzB	4312	4804	1	5792235	5792726	+	163	Phenazine biosynthesis protein PhzB
+PCL1607	BNDGAH_05167	phzC	4828	6031	1	5792751	5793953	+	400	putative phospho-2-dehydro-3-deoxyheptonate aldolase
+PCL1607	BNDGAH_05168	phzD	6046	6670	1	5793969	5794592	+	207	putative isochorismatase
+PCL1607	BNDGAH_05169	phzE	6666	8580	1	5794589	5796502	+	637	Anthranilate synthase, phenazine specific
+PCL1607	BNDGAH_05170	phzF	8582	9419	1	5796505	5797341	+	278	Trans-2,3-dihydro-3-hydroxyanthranilate isomerase
+PCL1607	BNDGAH_05171	phzG	9415	10084	1	5797338	5798006	+	222	phenazine biosynthesis FMN-dependent oxidase PhzG
+PCL1607	BNDGAH_05172	phzH	10195	12028	1	5798118	5799950	+	610	asparagine synthase (glutamine-hydrolyzing)
+PCL1607	BNDGAH_05173	ggt	12527	14366	1	5800450	5802288	+	612	gamma-glutamyltransferase
+PCL1601	AEPAFF_02819	flank	0	1464	1	349431	350894	+	487	Amidase domain-containing protein
+PCL1601	AEPAFF_02821	phzI	1820	2408	1	351251	351838	+	195	Acyl-homoserine-lactone synthase
+PCL1601	AEPAFF_02822	phzR	2456	3122	-1	351887	352552	-	221	Transcriptional activator protein PhzR
+PCL1601	AEPAFF_02823	phzA	3607	4099	1	353038	353529	+	163	Phenazine biosynthesis protein PhzA
+PCL1601	AEPAFF_02824	phzB	4125	4617	1	353556	354047	+	163	Phenazine biosynthesis protein PhzB
+PCL1601	AEPAFF_02825	phzC	4640	5843	1	354071	355273	+	400	putative phospho-2-dehydro-3-deoxyheptonate aldolase
+PCL1601	AEPAFF_02826	phzD	5858	6482	1	355289	355912	+	207	Isochorismatase
+PCL1601	AEPAFF_02827	phzE	6478	8392	1	355909	357822	+	637	Anthranilate synthase, phenazine specific
+PCL1601	AEPAFF_02828	phzF	8394	9231	1	357825	358661	+	278	Trans-2,3-dihydro-3-hydroxyanthranilate isomerase
+PCL1601	AEPAFF_02829	phzG	9227	9896	1	358658	359326	+	222	phenazine biosynthesis FMN-dependent oxidase PhzG
+PCL1601	AEPAFF_02830	phzH	9946	11779	1	359377	361209	+	610	asparagine synthase (glutamine-hydrolyzing)
+PCL1601	AEPAFF_02831	ggt	12089	13928	1	361520	363358	+	612	gamma-glutamyltransferase
+B25	BDODJN_05339	flank	0	1464	1	5857626	5859089	+	487	Amidase domain-containing protein
+B25	BDODJN_05341	phzI	2093	2549	1	5859719	5860174	+	151	Acyl-homoserine-lactone synthase
+B25	BDODJN_05342	phzR	2580	3306	-1	5860206	5860931	-	241	Transcriptional activator protein PhzR
+B25	BDODJN_05343	phzA	3735	4227	1	5861361	5861852	+	163	PhzA
+B25	BDODJN_05344	phzB	4255	4744	1	5861881	5862369	+	162	Phenazine biosynthesis protein PhzB
+B25	BDODJN_05345	phzC	4767	5970	1	5862393	5863595	+	400	putative phospho-2-dehydro-3-deoxyheptonate aldolase
+B25	BDODJN_05346	phzD	5985	6609	1	5863611	5864234	+	207	putative isochorismatase
+B25	BDODJN_05347	phzE	6605	8519	1	5864231	5866144	+	637	Anthranilate synthase, phenazine specific
+B25	BDODJN_05348	phzF	8521	9358	1	5866147	5866983	+	278	Trans-2,3-dihydro-3-hydroxyanthranilate isomerase
+B25	BDODJN_05349	phzG	9354	10023	1	5866980	5867648	+	222	phenazine biosynthesis FMN-dependent oxidase PhzG
+B25	BDODJN_05350	ggt	10254	12093	1	5867880	5869718	+	612	gamma-glutamyltransferase

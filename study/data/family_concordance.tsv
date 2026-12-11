@@ -1,0 +1,4 @@
+family	paired_taxa	luxi_splits	luxr_splits	shared_splits	RF	normalized_RF	strong_incompatible_edge_pairs
+Phz	14	11	11	8	6	0.2727272727272727	0
+Csa	12	9	9	3	12	0.6666666666666666	0
+Aur	7	4	4	2	4	0.5	0

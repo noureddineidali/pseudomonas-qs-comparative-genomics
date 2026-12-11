@@ -1,0 +1,65 @@
+subset	tree	pairs	spearman
+within PhzH	species	10	0.8808
+within PhzH	PhzI	10	0.8519
+within PhzH	PhzR	10	0.8889
+within PhzH	PhzA-G	10	1.0
+within PhzO	species	28	0.6985
+within PhzO	PhzI	28	0.4671
+within PhzO	PhzR	28	0.6877
+within PhzO	PhzA-G	28	0.6631
+exclude 30-84	species	78	0.5627
+exclude 30-84	PhzI	78	0.7129
+exclude 30-84	PhzR	78	0.6863
+exclude 30-84	PhzA-G	78	0.9406
+exclude ATCC 15926	species	78	0.5542
+exclude ATCC 15926	PhzI	78	0.7025
+exclude ATCC 15926	PhzR	78	0.6629
+exclude ATCC 15926	PhzA-G	78	0.9362
+exclude B25	species	78	0.4985
+exclude B25	PhzI	78	0.7248
+exclude B25	PhzR	78	0.6042
+exclude B25	PhzA-G	78	0.9397
+exclude DSM 19603	species	78	0.4937
+exclude DSM 19603	PhzI	78	0.6947
+exclude DSM 19603	PhzR	78	0.6166
+exclude DSM 19603	PhzA-G	78	0.9272
+exclude DSM 21509	species	78	0.5359
+exclude DSM 21509	PhzI	78	0.6258
+exclude DSM 21509	PhzR	78	0.5847
+exclude DSM 21509	PhzA-G	78	0.9306
+exclude DSM 50083	species	78	0.5718
+exclude DSM 50083	PhzI	78	0.7186
+exclude DSM 50083	PhzR	78	0.6561
+exclude DSM 50083	PhzA-G	78	0.911
+exclude DSM 6698	species	78	0.5014
+exclude DSM 6698	PhzI	78	0.6678
+exclude DSM 6698	PhzR	78	0.6115
+exclude DSM 6698	PhzA-G	78	0.9392
+exclude JD37	species	78	0.5014
+exclude JD37	PhzI	78	0.6506
+exclude JD37	PhzR	78	0.6117
+exclude JD37	PhzA-G	78	0.93
+exclude PA23	species	78	0.4958
+exclude PA23	PhzI	78	0.6635
+exclude PA23	PhzR	78	0.6115
+exclude PA23	PhzA-G	78	0.9411
+exclude PCL1391	species	78	0.5173
+exclude PCL1391	PhzI	78	0.6562
+exclude PCL1391	PhzR	78	0.668
+exclude PCL1391	PhzA-G	78	0.9287
+exclude PCL1601	species	78	0.2115
+exclude PCL1601	PhzI	78	0.4789
+exclude PCL1601	PhzR	78	0.4042
+exclude PCL1601	PhzA-G	78	0.8977
+exclude PCL1607	species	78	0.5154
+exclude PCL1607	PhzI	78	0.6562
+exclude PCL1607	PhzR	78	0.668
+exclude PCL1607	PhzA-G	78	0.9287
+exclude S1Bt23	species	78	0.5495
+exclude S1Bt23	PhzI	78	0.7203
+exclude S1Bt23	PhzR	78	0.6783
+exclude S1Bt23	PhzA-G	78	0.9421
+exclude StFRB508	species	78	0.4931
+exclude StFRB508	PhzI	78	0.6513
+exclude StFRB508	PhzR	78	0.6128
+exclude StFRB508	PhzA-G	78	0.9582

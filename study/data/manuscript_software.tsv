@@ -1,0 +1,56 @@
+software_or_dataset	version_or_release	use_status	environment_or_purpose	provenance
+ncbi-datasets-cli	18.39.0	reported workflow or dependency	pchlor-genomics	metadata/software_versions.tsv
+FastANI	1.34	reported workflow or dependency	pchlor-genomics	metadata/software_versions.tsv
+pyANI	0.2.13.1	reported workflow or dependency	pchlor-anib	metadata/software_versions.tsv
+BLAST+	2.17.0	reported workflow or dependency	pchlor-anib	metadata/software_versions.tsv
+GToTree	1.8.10	reported workflow or dependency	pchlor-genomics	metadata/software_versions.tsv
+IQ-TREE	3.1.4	reported workflow or dependency	pchlor-genomics	metadata/software_versions.tsv
+HMMER	3.4	reported workflow or dependency	pchlor-genomics	metadata/software_versions.tsv
+MUSCLE	5.1.linux64	reported workflow or dependency	pchlor-genomics	metadata/software_versions.tsv
+trimAl	1.5.rev1	reported workflow or dependency	pchlor-genomics	metadata/software_versions.tsv
+Prodigal	2.6.3	reported workflow or dependency	pchlor-genomics	metadata/software_versions.tsv
+GNU Parallel	20260922	reported workflow or dependency	pchlor-genomics	metadata/software_versions.tsv
+R	4.5.3	reported workflow or dependency	pchlor-trees	metadata/software_versions.tsv
+ape	5.8.1	reported workflow or dependency	pchlor-trees	metadata/software_versions.tsv
+ggtree	4.0.5	reported workflow or dependency	pchlor-trees	metadata/software_versions.tsv
+ggtreeExtra	1.20.1	reported workflow or dependency	pchlor-trees	metadata/software_versions.tsv
+ggplot2	4.0.3	reported workflow or dependency	pchlor-trees	metadata/software_versions.tsv
+ggrepel	0.9.8	reported workflow or dependency	pchlor-trees	metadata/software_versions.tsv
+svglite	2.2.2	reported workflow or dependency	pchlor-trees	metadata/software_versions.tsv
+ragg	1.5.2	reported workflow or dependency	pchlor-trees	metadata/software_versions.tsv
+digest	0.6.39	reported workflow or dependency	pchlor-trees	metadata/software_versions.tsv
+jsonlite	2.0.0	reported workflow or dependency	pchlor-trees	metadata/software_versions.tsv
+patchwork	1.3.2	reported workflow or dependency	pchlor-trees	metadata/software_versions.tsv
+gtable	0.3.6	reported workflow or dependency	pchlor-trees	metadata/software_versions.tsv
+systemfonts	1.3.2	reported workflow or dependency	pchlor-trees	metadata/software_versions.tsv
+dplyr	1.2.1	reported workflow or dependency	pchlor-trees	metadata/software_versions.tsv
+SeqKit	2.14.0	reported workflow or dependency	pchlor-genomics	metadata/software_versions.tsv
+Python (plotting)	3.13.0	reported workflow or dependency	Python plotting	metadata/software_versions.tsv
+NumPy	2.3.2	reported workflow or dependency	Python plotting	metadata/software_versions.tsv
+Matplotlib	3.10.5	reported workflow or dependency	Python plotting	metadata/software_versions.tsv
+Bakta	1.12.2	final workflow	Standardized CDS, RNA and pseudogene calls	study/data/bakta.tsv
+Bakta db	Full 6.0	final workflow	Reference annotation	study/data/bakta.tsv
+TYGS	server build unreported	final workflow	Type-strain search and dDDH	reports/05_tygs_round2_analysis.md
+GGDC	4.0	final workflow	dDDH estimation in TYGS	reports/05_tygs_round2_analysis.md
+FastME	2.1.6.1	final workflow	GBDP tree within TYGS	reports/05_tygs_round2_analysis.md
+MASH	server build unreported	final workflow	Candidate type-strain selection within TYGS	reports/05_tygs_round2_analysis.md
+Gammaproteobacteria SCG collection	172 targets; SHA-256 in source	final workflow	GToTree marker dataset	docs/reproducibility.md
+Pfam-A	38.2	final workflow	Three QS models and 19 targeted biosynthetic models	results/06_bgc/06_reference_verification/pfam_models.tsv
+RefAHL	20250421	final workflow	134 experimentally curated synthase entries	results/05_qs/03_locus_classification/01_homology/refahl_metadata.tsv
+Python	3.15.1	final workflow	QS domain-screen execution	results/05_qs/02_pfam_screen/full19/provenance.json
+antiSMASH	8.0.4	final workflow	Relaxed bacterial detection and KnownClusterBlast	scripts/run_antismash19.py
+GECCO	0.11.0	final workflow	Independent CRF predictions using deposited Bakta CDS	results/06_bgc/03_gecco/gecco_overview.md
+MIBiG	4.0; versioned records	final workflow	ClusterCompare metadata and KnownClusterBlast background	results/06_bgc/06_reference_verification/available_resources.tsv
+MAFFT	7.525	final workflow	Individual protein alignments and regulatory intervals	results/06_bgc/09_evolution/README.md
+Biopython	1.88 (synteny pilot)	final workflow	Pairwise alignment and coordinate extraction	results/06_bgc/08_comparative_synteny/visualization_pilot/README.md
+clinker	0.0.32	final workflow	Interactive locus diagrams	results/06_bgc/08_comparative_synteny/refined_synteny/README.md
+clustermap.js	bundled with clinker 0.0.32	final workflow	Interactive rendering	results/06_bgc/08_comparative_synteny/refined_synteny/README.md
+gggenomes	1.2.0	final workflow	Static synteny and multilayer spatial tracks	results/06_bgc/08_comparative_synteny/visualization_pilot/README.md
+SciPy	run-specific build unreported	final workflow	Spearman rank comparison	results/07_integration/regulatory_architecture/compare.py
+Quarto	1.6.42	final workflow	Current public manuscript renderer	study/report.html
+pyGenomeViz	1.7.0	pilot only	Compared alongside clinker and gggenomes	results/06_bgc/08_comparative_synteny/visualization_pilot/README.md
+MIBiG KnownClusterBlast protein set	4.0; 39,992 records	final workflow	Background comparison; SHA-256 65b9a9bc8700d8fef54b80a2e57d88e7ca8e05f1b57a848bb6a5e8f47a3070b9	results/06_bgc/06_reference_verification/available_resources.tsv
+MIBiG ClusterCompare metadata and proteins	4.0	final workflow	Component mapping with versioned records and curated supplementary proteins	results/06_bgc/06_reference_verification/inputs/reference_metadata.tsv
+QS three-profile HMM set	Pfam 38.2; PF00765.24, PF03472.22, PF00196.26	final workflow	SHA-256 2f766dc3f2034b7919b832f27c6b73b313beed18beca25963e3c733421ea5f26	results/05_qs/02_pfam_screen/full19/provenance.json
+NCBI assembly-quality estimates	assembly-specific NCBI CheckM versions	external metadata	Provider estimates stored per accession	metadata/genomes.tsv
+TYGS reference genome database	dated server selection; no frozen database release in local export	server reference resource	Distinct taxon selections in two jobs	reports/05_tygs_round2_analysis.md

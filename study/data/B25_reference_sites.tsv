@@ -1,0 +1,18 @@
+reference	reference_strain	reference_site	reference_effect	source_doi	old_column_local	old_column_global	B25_aa	B25_position	PhzI_30_84_aa	correspondence
+Vib_001a	Vibrio (Aliivibrio) fischeri MJ1	R25	test substitution below assay detection	10.1128/jb.179.15.4882-4887.1997	26	26	-	NA	R	missing in annotated B25
+Vib_001a	Vibrio (Aliivibrio) fischeri MJ1	E44	test substitution below assay detection	10.1128/jb.179.15.4882-4887.1997	48	48	-	NA	E	missing in annotated B25
+Vib_001a	Vibrio (Aliivibrio) fischeri MJ1	D46	test substitution below assay detection	10.1128/jb.179.15.4882-4887.1997	50	50	D	2	D	retained
+Vib_001a	Vibrio (Aliivibrio) fischeri MJ1	D49	test substitution below assay detection	10.1128/jb.179.15.4882-4887.1997	53	53	D	5	D	retained
+Vib_001a	Vibrio (Aliivibrio) fischeri MJ1	D60	test substitution below assay detection	10.1128/jb.179.15.4882-4887.1997	64	64	N	16	N	substituted
+Vib_001a	Vibrio (Aliivibrio) fischeri MJ1	G67	test substitution below assay detection	10.1128/jb.179.15.4882-4887.1997	71	71	G	23	G	retained
+Vib_001a	Vibrio (Aliivibrio) fischeri MJ1	R70	test substitution below assay detection	10.1128/jb.179.15.4882-4887.1997	74	74	R	26	R	retained
+Vib_001a	Vibrio (Aliivibrio) fischeri MJ1	R104	test substitution below assay detection	10.1128/jb.179.15.4882-4887.1997	107	107	R	59	R	retained
+Vib_001a	Vibrio (Aliivibrio) fischeri MJ1	A133	test substitution below assay detection	10.1128/jb.179.15.4882-4887.1997	137	137	A	79	A	retained
+Vib_001a	Vibrio (Aliivibrio) fischeri MJ1	E150	test substitution below assay detection	10.1128/jb.179.15.4882-4887.1997	154	154	E	96	E	retained
+Vib_001a	Vibrio (Aliivibrio) fischeri MJ1	G164	test substitution below assay detection	10.1128/jb.179.15.4882-4887.1997	168	168	G	110	G	retained
+Vib_001a	Vibrio (Aliivibrio) fischeri MJ1	T74	test substitution retained reduced activity	10.1128/jb.179.15.4882-4887.1997	78	78	T	30	T	retained
+Vib_001a	Vibrio (Aliivibrio) fischeri MJ1	P94	test substitution retained reduced activity	10.1128/jb.179.15.4882-4887.1997	97	97	P	49	P	retained
+Vib_001a	Vibrio (Aliivibrio) fischeri MJ1	C59	Cys-to-Ser retained substantial activity	10.1128/jb.179.15.4882-4887.1997	63	63	F	15	F	substituted
+Vib_001a	Vibrio (Aliivibrio) fischeri MJ1	C68	Cys-to-Ser retained substantial activity	10.1128/jb.179.15.4882-4887.1997	72	72	C	24	C	retained
+Vib_001a	Vibrio (Aliivibrio) fischeri MJ1	C160	Cys-to-Ser retained substantial activity	10.1128/jb.179.15.4882-4887.1997	164	164	Y	106	Y	substituted
+Pan_003	Pantoea (Erwinia) stewartii SS104	T140	side-chain substitution altered AHL product profile	10.1128/JB.188.2.773-783.2006	147	147	G	89	G	substituted

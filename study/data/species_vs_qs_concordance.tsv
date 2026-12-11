@@ -1,0 +1,7 @@
+family	protein_type	matched_strain_count	matched_strains	species_splits	QS_splits	shared_splits	RF	normalized_RF	source_qualified_shared_splits	single_source_qualified_shared_splits	source_qualified_incompatible_pairs	single_source_qualified_incompatible_pairs	species_sensitivity_shared_splits	species_sensitivity_RF	species_sensitivity_normalized_RF	conflicts_qualified_against_species_sensitivity	multi_source_species_paths	multi_source_QS_paths
+Phz	LuxI	14	30-84;ATCC 15926;B25;DSM 19603;DSM 21509;DSM 50083;DSM 6698;JD37;PA23;PCL1391;PCL1601;PCL1607;S1Bt23;StFRB508	11	11	6	10	0.45454545454545453	0	0	1	1	6	10	0.45454545454545453	1	0	0
+Phz	LuxR	14	30-84;ATCC 15926;B25;DSM 19603;DSM 21509;DSM 50083;DSM 6698;JD37;PA23;PCL1391;PCL1601;PCL1607;S1Bt23;StFRB508	11	11	6	10	0.45454545454545453	3	3	0	0	6	10	0.45454545454545453	0	0	0
+Csa	LuxI	12	30-84;ATCC 15926;B25;DSM 19603;DSM 21509;DSM 50083;DSM 6698;JD37;PA23;PCL1606;S1Bt23;StFRB508	9	9	4	10	0.5555555555555556	1	1	0	0	4	10	0.5555555555555556	0	1	0
+Csa	LuxR	12	30-84;ATCC 15926;B25;DSM 19603;DSM 21509;DSM 50083;DSM 6698;JD37;PA23;PCL1606;S1Bt23;StFRB508	9	9	3	12	0.6666666666666666	2	2	0	0	3	12	0.6666666666666666	0	1	1
+Aur	LuxI	7	B25;DSM 19603;DSM 6698;JD37;PA23;PCL1606;StFRB508	4	4	2	4	0.5	0	0	0	0	2	4	0.5	0	0	0
+Aur	LuxR	7	B25;DSM 19603;DSM 6698;JD37;PA23;PCL1606;StFRB508	4	4	3	2	0.25	1	1	0	0	3	2	0.25	0	0	1

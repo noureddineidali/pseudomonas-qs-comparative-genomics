@@ -1,0 +1,109 @@
+release_file	research_source	preparation
+data/windows.tsv	results/07_integration/tables/windows.tsv	archived data or figure
+data/focal_splits.tsv	results/07_integration/tables/focal_splits.tsv	archived data or figure
+data/genome_repertoire.tsv	results/07_integration/tables/genome_repertoire.tsv	archived data or figure
+data/window_regions.tsv	results/07_integration/tables/window_regions.tsv	archived data or figure
+data/window_genes.tsv	results/07_integration/tables/window_genes.tsv	archived data or figure
+data/qs_pathway_distances.tsv	results/07_integration/tables/qs_pathway_distances.tsv	archived data or figure
+data/genomes.tsv	metadata/genomes.tsv	archived data or figure
+data/software_versions.tsv	metadata/software_versions.tsv	archived data or figure
+data/tree_distance_agreement.tsv	results/07_integration/regulatory_architecture/tree_distance_agreement.tsv	archived data or figure
+data/tree_distance_sensitivity.tsv	results/07_integration/regulatory_architecture/tree_distance_sensitivity.tsv	archived data or figure
+data/interval_comparison.tsv	results/07_integration/regulatory_architecture/interval_comparison.tsv	archived data or figure
+data/reference_landmark_comparison.tsv	results/07_integration/regulatory_architecture/reference_landmark_comparison.tsv	archived data or figure
+data/spacer14_aligned.fna	results/07_integration/regulatory_architecture/spacer14_aligned.fna	archived data or figure
+data/regulatory_region_evidence.tsv	results/07_integration/regulatory_architecture/regulatory_region_evidence.tsv	archived data or figure
+data/PhzR_domain_comparison.tsv	results/07_integration/regulatory_architecture/PhzR_domain_comparison.tsv	archived data or figure
+data/pairwise_comparison.tsv	results/07_integration/regulatory_architecture/pairwise_comparison.tsv	archived data or figure
+data/marker19_sensitivity.nwk	results/trees/marker19_sensitivity.nwk	archived data or figure
+data/marker19_primary.nwk	results/trees/marker19_primary.nwk	archived data or figure
+data/luxr43.treefile	results/05_qs/04_protein_phylogeny/02_trees/luxr43.treefile	archived data or figure
+data/luxi33.treefile	results/05_qs/04_protein_phylogeny/02_trees/luxi33.treefile	archived data or figure
+data/phylogeny_metadata.tsv	results/05_qs/04_protein_phylogeny/01_alignments/phylogeny_metadata.tsv	archived data or figure
+data/family_concordance.tsv	results/05_qs/04_protein_phylogeny/03_analysis/family_concordance.tsv	archived data or figure
+data/family_supports.tsv	results/05_qs/04_protein_phylogeny/03_analysis/family_supports.tsv	archived data or figure
+data/species_vs_qs_concordance.tsv	results/05_qs/04_protein_phylogeny/05_species_integration/species_vs_qs_concordance.tsv	archived data or figure
+data/pathway_by_genome19.tsv	results/06_bgc/06_reference_verification/review_v0.1/pathway_by_genome19.tsv	Internal inventory labels expanded for publication
+data/biosynthetic_gene_identity19.tsv	results/06_bgc/06_reference_verification/review_v0.1/biosynthetic_gene_identity19.tsv	archived data or figure
+data/gecco_only_candidate_evidence.tsv	results/06_bgc/07_gecco_only_assessment/gecco_only_candidate_evidence.tsv	archived data or figure
+data/block_screen19.tsv	results/06_bgc/08_comparative_synteny/block_screen19.tsv	archived data or figure
+data/B25_reference_sites.tsv	results/06_bgc/09_evolution/phenazine/reference_sites/B25_reference_sites.tsv	archived data or figure
+data/method_statistics.tsv	results/ani/panel16_v0.1/method_statistics.tsv	archived data or figure
+data/pairwise_method_comparison.tsv	results/ani/panel16_v0.1/pairwise_method_comparison.tsv	archived data or figure
+data/translation_start_comparison.tsv	results/05_qs/03_locus_classification/02_classification_review/translation_start_comparison.tsv	archived data or figure
+data/qs_locus_pairs_reviewed.tsv	results/05_qs/03_locus_classification/02_classification_review/qs_locus_pairs_reviewed.tsv	Internal inventory labels expanded for publication
+data/phenazine-core.nwk	results/06_bgc/09_evolution/phenazine/full/trees/concatenated.treefile	archived data or figure
+code/plot_ani_panel16.py	scripts/plot_ani_panel16.py	archived data or figure
+code/plot_marker_phylogeny19.R	scripts/plot_marker_phylogeny19.R	archived data or figure
+code/phylogeny_theme.R	scripts/phylogeny_theme.R	archived data or figure
+code/prepare_marker_sensitivity19.py	scripts/prepare_marker_sensitivity19.py	archived data or figure
+assets/fastani_heatmap_16.png	figures/fastani_heatmap_16.png	archived data or figure
+assets/fastani_heatmap_16.pdf	figures/fastani_heatmap_16.pdf	archived data or figure
+assets/ani_concordance_16.png	figures/ani_concordance_16.png	archived data or figure
+assets/ani_concordance_16.pdf	figures/ani_concordance_16.pdf	archived data or figure
+assets/marker_phylogeny_19.png	figures/marker_phylogeny_19.png	archived data or figure
+assets/marker_phylogeny_19.pdf	figures/marker_phylogeny_19.pdf	archived data or figure
+assets/tygs_round2.png	figures/tygs_round2.png	archived data or figure
+assets/tygs_round2.pdf	figures/tygs_round2.pdf	archived data or figure
+assets/02_spatial.svg	results/07_integration/figures/02_spatial.svg	archived data or figure
+assets/03_species_synteny.svg	results/07_integration/figures/03_species_synteny.svg	archived data or figure
+assets/01_repertoire.svg	results/07_integration/figures/01_repertoire.svg	presentation labels revised
+assets/04_evolutionary_splits.svg	results/07_integration/figures/04_evolutionary_splits.svg	archived data or figure
+assets/05_B25_alignment.svg	results/07_integration/figures/05_B25_alignment.svg	annotated length comparison added
+assets/01_repertoire.pdf	results/07_integration/figures/01_repertoire.pdf	presentation labels revised
+assets/04_evolutionary_splits.pdf	results/07_integration/figures/04_evolutionary_splits.pdf	archived data or figure
+assets/05_B25_alignment.pdf	results/07_integration/figures/05_B25_alignment.pdf	annotated length comparison added
+assets/02_spatial.pdf	results/07_integration/figures/02_spatial.pdf	archived data or figure
+assets/03_species_synteny.pdf	results/07_integration/figures/03_species_synteny.pdf	archived data or figure
+assets/01_spacer_alignment.pdf	results/07_integration/regulatory_architecture/01_spacer_alignment.pdf	archived data or figure
+assets/01_spacer_alignment.svg	results/07_integration/regulatory_architecture/01_spacer_alignment.svg	archived data or figure
+assets/02_interval_architecture.svg	results/07_integration/regulatory_architecture/02_interval_architecture.svg	archived data or figure
+assets/02_interval_architecture.pdf	results/07_integration/regulatory_architecture/02_interval_architecture.pdf	archived data or figure
+assets/figure_02_luxr43_scaled.svg	results/05_qs/04_protein_phylogeny/04_figures/figure_02_luxr43_scaled.svg	archived data or figure
+assets/figure_01_luxi33_scaled.svg	results/05_qs/04_protein_phylogeny/04_figures/figure_01_luxi33_scaled.svg	archived data or figure
+assets/figure_02_luxr43_scaled.pdf	results/05_qs/04_protein_phylogeny/04_figures/figure_02_luxr43_scaled.pdf	archived data or figure
+assets/figure_01_luxi33_scaled.pdf	results/05_qs/04_protein_phylogeny/04_figures/figure_01_luxi33_scaled.pdf	archived data or figure
+assets/phenazine-clinker.html	results/06_bgc/08_comparative_synteny/refined_synteny/phenazine/clinker.html	responsive viewport added
+data/phenazine-links.tsv	results/06_bgc/08_comparative_synteny/refined_synteny/phenazine/links.tsv	archived data or figure
+assets/phenazine-clinker.pdf	results/06_bgc/08_comparative_synteny/refined_synteny/phenazine/clinker.pdf	archived data or figure
+assets/phenazine-gggenomes.svg	results/06_bgc/08_comparative_synteny/visualization_pilot/gggenomes.svg	archived data or figure
+assets/pyrrolnitrin-clinker.html	results/06_bgc/08_comparative_synteny/refined_synteny/pyrrolnitrin/clinker.html	responsive viewport added
+data/pyrrolnitrin-links.tsv	results/06_bgc/08_comparative_synteny/refined_synteny/pyrrolnitrin/links.tsv	archived data or figure
+assets/pyrrolnitrin-clinker.pdf	results/06_bgc/08_comparative_synteny/refined_synteny/pyrrolnitrin/clinker.pdf	archived data or figure
+assets/pyrrolnitrin-gggenomes.svg	results/06_bgc/08_comparative_synteny/refined_synteny/pyrrolnitrin/gggenomes.svg	archived data or figure
+assets/resorcinol-clinker.html	results/06_bgc/08_comparative_synteny/refined_synteny/resorcinol/clinker.html	responsive viewport added
+data/resorcinol-links.tsv	results/06_bgc/08_comparative_synteny/refined_synteny/resorcinol/links.tsv	archived data or figure
+assets/resorcinol-clinker.pdf	results/06_bgc/08_comparative_synteny/refined_synteny/resorcinol/clinker.pdf	archived data or figure
+assets/resorcinol-gggenomes.svg	results/06_bgc/08_comparative_synteny/refined_synteny/resorcinol/gggenomes.svg	archived data or figure
+assets/lipopeptide-clinker.html	results/06_bgc/08_comparative_synteny/refined_synteny/lipopeptide/clinker.html	responsive viewport added
+data/lipopeptide-links.tsv	results/06_bgc/08_comparative_synteny/refined_synteny/lipopeptide/links.tsv	archived data or figure
+assets/lipopeptide-clinker.pdf	results/06_bgc/08_comparative_synteny/refined_synteny/lipopeptide/clinker.pdf	archived data or figure
+assets/lipopeptide-gggenomes.svg	results/06_bgc/08_comparative_synteny/refined_synteny/lipopeptide/gggenomes.svg	archived data or figure
+assets/hybrid-clinker.html	results/06_bgc/08_comparative_synteny/refined_synteny/hybrid/clinker.html	responsive viewport added
+data/hybrid-links.tsv	results/06_bgc/08_comparative_synteny/refined_synteny/hybrid/links.tsv	archived data or figure
+assets/hybrid-clinker.pdf	results/06_bgc/08_comparative_synteny/refined_synteny/hybrid/clinker.pdf	archived data or figure
+assets/hybrid-gggenomes.svg	results/06_bgc/08_comparative_synteny/refined_synteny/hybrid/gggenomes.svg	archived data or figure
+assets/accessory-clinker.html	results/06_bgc/08_comparative_synteny/refined_synteny/accessory/clinker.html	responsive viewport added
+data/accessory-links.tsv	results/06_bgc/08_comparative_synteny/refined_synteny/accessory/links.tsv	archived data or figure
+assets/accessory-clinker.pdf	results/06_bgc/08_comparative_synteny/refined_synteny/accessory/clinker.pdf	archived data or figure
+assets/accessory-gggenomes.svg	results/06_bgc/08_comparative_synteny/refined_synteny/accessory/gggenomes.svg	archived data or figure
+data/bakta.tsv	results/04_annotation/summary/bakta_annotation_summary19.tsv	public column selection
+data/region-overlap.tsv	results/06_bgc/04_integration/bgc_overlap.tsv	archived data or figure
+data/phenazine-genes.tsv	results/06_bgc/08_comparative_synteny/visualization_pilot/data/genes.tsv	byte copy
+data/phenazine-palette.tsv	results/06_bgc/08_comparative_synteny/visualization_pilot/data/palette.tsv	byte copy
+data/tygs-closest-types.tsv	results/03_phylogenomics/tygs_round2/tables/closest_type_strains.tsv	byte copy
+data/tygs-submitted-pairs.tsv	results/03_phylogenomics/tygs_round2/tables/submitted_pair_comparison.tsv	byte copy
+data/published-locus-mappings.tsv	results/05_qs/03_locus_classification/01_homology/published_locus_references.tsv	byte copy
+data/refahl-reference-mapping.tsv	results/05_qs/03_locus_classification/01_homology/refahl_metadata.tsv	byte copy
+data/core-sensitivity.tsv	results/06_bgc/09_evolution/phenazine/B25_exclusion.tsv	byte copy
+data/core-comparisons.tsv	results/06_bgc/09_evolution/phenazine/topology_comparisons.tsv	byte copy
+assets/atlas-phenazine.png	results/06_bgc/08_comparative_synteny/refined_synteny/phenazine/clinker.svg	Cropped preview of the existing vector map
+assets/atlas-pyrrolnitrin.png	results/06_bgc/08_comparative_synteny/refined_synteny/pyrrolnitrin/clinker.svg	Cropped preview of the existing vector map
+assets/atlas-resorcinol.png	results/06_bgc/08_comparative_synteny/refined_synteny/resorcinol/clinker.svg	Cropped preview of the existing vector map
+assets/atlas-lipopeptide.png	results/06_bgc/08_comparative_synteny/refined_synteny/lipopeptide/clinker.svg	Cropped preview of the existing vector map
+assets/atlas-hybrid.png	results/06_bgc/08_comparative_synteny/refined_synteny/hybrid/clinker.svg	Cropped preview of the existing vector map
+assets/atlas-accessory.png	results/06_bgc/08_comparative_synteny/refined_synteny/accessory/clinker.svg	Cropped preview of the existing vector map
+data/five-protein-detector-overlaps.tsv	results/06_bgc/08_comparative_synteny/locus_summary.tsv	Accessory block rows and native intervals with detector IDs
+assets/biosynthetic_diversity_refined.svg	study/code/plot_biosynthetic_diversity.py	Region intersections, pathway assessments and reviewed block detector overlaps
+assets/biosynthetic_diversity_refined.pdf	study/code/plot_biosynthetic_diversity.py	Vector export of Figure 5
+assets/biosynthetic_diversity_refined.png	study/code/plot_biosynthetic_diversity.py	600-dpi export of Figure 5

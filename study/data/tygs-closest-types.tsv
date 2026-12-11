@@ -1,0 +1,5 @@
+strain	assembly_accession	rank_by_d4	type_strain	type_assembly_as_exported	d0_percent	d0_ci_low	d0_ci_high	d4_percent	d4_ci_low	d4_ci_high	d6_percent	d6_ci_low	d6_ci_high	gc_difference_pp
+PCL1606	GCA_000963835.2	1	Pseudomonas chlororaphis subsp. aurantiaca DSM 19603	GCF_003851835	71.0	67.0	74.6	41.1	38.6	43.6	64.9	61.5	68.1	1.15
+PCL1601	GCA_001921865.1	1	Pseudomonas chlororaphis subsp. phenazini S1Bt23	GCA_034044175	68.2	64.3	71.8	41.7	39.2	44.2	62.9	59.6	66.1	0.74
+B25	GCA_003851985.1	1	Pseudomonas chlororaphis subsp. aurantiaca DSM 19603	GCF_003851835	68.6	64.7	72.3	66.2	63.2	69.0	70.3	66.9	73.6	0.91
+14D6	GCA_003731765.1	1	Pseudomonas morbosilactucae MAFF 302030	GCA_023241715	88.0	84.5	90.8	87.6	85.1	89.8	90.7	88.0	92.8	0.37

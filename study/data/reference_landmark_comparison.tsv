@@ -1,0 +1,85 @@
+strain	reference_element	reference_nt	matches	substitutions	relative_deletion_nt	relative_insertion_nt	identical	downstream_spacing_change_bp
+30-84	phz_box	18	18	0	0	0	True	0
+S1Bt23	phz_box	18	18	0	0	0	True	0
+ATCC 15926	phz_box	18	18	0	0	0	True	0
+PA23	phz_box	18	18	0	0	0	True	-1
+StFRB508	phz_box	18	18	0	0	0	True	0
+DSM 6698	phz_box	18	18	0	0	0	True	0
+DSM 19603	phz_box	18	18	0	0	0	True	0
+JD37	phz_box	18	18	0	0	0	True	0
+PCL1391	phz_box	18	18	0	0	0	True	1
+DSM 50083	phz_box	18	18	0	0	0	True	-1
+DSM 21509	phz_box	18	18	0	0	0	True	0
+PCL1607	phz_box	18	18	0	0	0	True	1
+PCL1601	phz_box	18	18	0	0	0	True	3
+B25	phz_box	18	17	1	0	0	False	-1
+30-84	putative_minus10	6	6	0	0	0	True	0
+S1Bt23	putative_minus10	6	6	0	0	0	True	0
+ATCC 15926	putative_minus10	6	6	0	0	0	True	0
+PA23	putative_minus10	6	6	0	0	0	True	-1
+StFRB508	putative_minus10	6	6	0	0	0	True	0
+DSM 6698	putative_minus10	6	6	0	0	0	True	0
+DSM 19603	putative_minus10	6	6	0	0	0	True	0
+JD37	putative_minus10	6	6	0	0	0	True	0
+PCL1391	putative_minus10	6	6	0	0	0	True	1
+DSM 50083	putative_minus10	6	6	0	0	0	True	-1
+DSM 21509	putative_minus10	6	6	0	0	0	True	0
+PCL1607	putative_minus10	6	6	0	0	0	True	1
+PCL1601	putative_minus10	6	6	0	0	0	True	3
+B25	putative_minus10	6	6	0	0	0	True	-1
+30-84	RNAseq_plus1	1	1	0	0	0	True	0
+S1Bt23	RNAseq_plus1	1	1	0	0	0	True	0
+ATCC 15926	RNAseq_plus1	1	1	0	0	0	True	0
+PA23	RNAseq_plus1	1	1	0	0	0	True	-1
+StFRB508	RNAseq_plus1	1	1	0	0	0	True	0
+DSM 6698	RNAseq_plus1	1	1	0	0	0	True	0
+DSM 19603	RNAseq_plus1	1	1	0	0	0	True	0
+JD37	RNAseq_plus1	1	1	0	0	0	True	0
+PCL1391	RNAseq_plus1	1	1	0	0	0	True	1
+DSM 50083	RNAseq_plus1	1	1	0	0	0	True	-1
+DSM 21509	RNAseq_plus1	1	1	0	0	0	True	0
+PCL1607	RNAseq_plus1	1	1	0	0	0	True	1
+PCL1601	RNAseq_plus1	1	1	0	0	0	True	3
+B25	RNAseq_plus1	1	1	0	0	0	True	-1
+30-84	repeat_1	9	9	0	0	0	True	0
+S1Bt23	repeat_1	9	9	0	0	0	True	0
+ATCC 15926	repeat_1	9	9	0	0	0	True	0
+PA23	repeat_1	9	9	0	0	0	True	-1
+StFRB508	repeat_1	9	8	1	0	0	False	0
+DSM 6698	repeat_1	9	9	0	0	0	True	0
+DSM 19603	repeat_1	9	9	0	0	0	True	0
+JD37	repeat_1	9	9	0	0	0	True	0
+PCL1391	repeat_1	9	8	1	0	0	False	1
+DSM 50083	repeat_1	9	9	0	0	0	True	-1
+DSM 21509	repeat_1	9	8	1	0	0	False	0
+PCL1607	repeat_1	9	8	1	0	0	False	1
+PCL1601	repeat_1	9	6	3	0	0	False	3
+B25	repeat_1	9	8	1	0	0	False	-1
+30-84	repeat_2	9	9	0	0	0	True	0
+S1Bt23	repeat_2	9	9	0	0	0	True	0
+ATCC 15926	repeat_2	9	9	0	0	0	True	0
+PA23	repeat_2	9	9	0	0	0	True	0
+StFRB508	repeat_2	9	9	0	0	0	True	0
+DSM 6698	repeat_2	9	9	0	0	1	False	0
+DSM 19603	repeat_2	9	9	0	0	0	True	0
+JD37	repeat_2	9	9	0	0	0	True	0
+PCL1391	repeat_2	9	6	3	0	0	False	-1
+DSM 50083	repeat_2	9	8	1	0	0	False	0
+DSM 21509	repeat_2	9	6	3	0	0	False	-1
+PCL1607	repeat_2	9	6	3	0	0	False	-1
+PCL1601	repeat_2	9	6	3	0	0	False	0
+B25	repeat_2	9	8	0	1	0	False	0
+30-84	putative_RBS	6	6	0	0	0	True	0
+S1Bt23	putative_RBS	6	6	0	0	0	True	0
+ATCC 15926	putative_RBS	6	6	0	0	0	True	0
+PA23	putative_RBS	6	6	0	0	0	True	0
+StFRB508	putative_RBS	6	6	0	0	0	True	0
+DSM 6698	putative_RBS	6	6	0	0	0	True	0
+DSM 19603	putative_RBS	6	6	0	0	0	True	0
+JD37	putative_RBS	6	6	0	0	0	True	0
+PCL1391	putative_RBS	6	6	0	0	0	True	-1
+DSM 50083	putative_RBS	6	6	0	0	0	True	0
+DSM 21509	putative_RBS	6	6	0	0	0	True	-1
+PCL1607	putative_RBS	6	6	0	0	0	True	-1
+PCL1601	putative_RBS	6	6	0	0	0	True	0
+B25	putative_RBS	6	6	0	0	0	True	0

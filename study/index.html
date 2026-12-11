@@ -1,0 +1,112 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="A comparative genomic investigation of bacterial communication, antimicrobial biosynthesis and regulatory architecture across 19 Pseudomonas genomes.">
+  <title>Talking, Listening and Responding</title>
+  <link href="style.css" rel="stylesheet">
+  <style>
+    .landing header {padding:2.5rem 0 .5rem}
+    .landing h1 {margin:.2em 0}
+    .landing section > p {max-width:80ch}
+    .links {display:flex;align-items:center;flex-wrap:wrap;gap:.6rem 1.3rem}
+    .art {display:block;margin:1.6rem 0}
+    .art img {display:block;width:100%}
+    .metrics {display:grid;grid-template-columns:repeat(3,minmax(0,1fr));margin:0;border-top:2px solid var(--green)}
+    .metrics div {padding:1rem .5rem;border-bottom:1px solid var(--line)}
+    .metrics dt {font-size:.9rem}
+    .metrics dd {margin:0;color:var(--ink);font:2.15rem Georgia,serif}
+    .themes {display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:.4rem 2rem}
+    .themes h3 {line-height:1.3;margin-bottom:.3rem}
+    .themes p {margin-top:.3rem}
+    @media(max-width:640px){.themes{grid-template-columns:1fr}.metrics{grid-template-columns:repeat(2,minmax(0,1fr))}}
+  </style>
+</head>
+<body class="landing">
+  <nav class="report-nav" aria-label="Study navigation">
+    <strong>Talking, Listening and Responding</strong>
+    <a href="report.html">Scientific report</a>
+    <a href="evidence.html">Computational methods and evidence</a>
+    <a href="roadmap.html">Research roadmap</a>
+  </nav>
+  <header>
+    <h1>Talking, Listening and Responding</h1>
+    <p class="subtitle">Comparative genomics of quorum sensing, antimicrobial biosynthesis and regulatory architecture in <i>Pseudomonas</i></p>
+    <p><strong>Noureddine IDALI | Independent computational research</strong></p>
+  </header>
+  <main>
+    <section>
+      <h2>How does the evolution of bacterial communication relate to the evolution of the machinery through which bacteria respond?</h2>
+      <p>Bacteria communicate through chemical signals, perceive information from their surroundings and produce specialized metabolites that influence microbial interactions.</p>
+      <p>This investigation explores the genomic and evolutionary relationships connecting these biological processes across 19 genomes centered on <i>Pseudomonas chlororaphis</i> and related lineages.</p>
+      <p>By integrating comparative genomics, protein characterization, genome mining, molecular phylogenetics and regulatory-sequence analysis, the study investigates how signaling systems and biosynthetic pathways diversify within conserved genomic architectures.</p>
+      <p class="links"><a class="action" href="report.html">Explore the scientific report</a><a href="assets/phenazine-clinker.html">Interactive genomic atlas</a></p>
+      <a class="art" href="assets/graphical-abstract.png"><img src="assets/graphical-abstract.png" width="1774" height="887" alt="Graphical abstract showing signal production, perception, regulatory DNA, biosynthetic responses and evolutionary comparisons."></a>
+    </section>
+    <section>
+      <h2>Research at a glance</h2>
+      <dl class="metrics">
+        <div><dt>Comparative genomes</dt><dd>19</dd></div>
+        <div><dt>Adjacent LuxI/LuxR candidate pairs</dt><dd>33</dd></div>
+        <div><dt>Dual-domain LuxR candidates</dt><dd>43</dd></div>
+        <div><dt>antiSMASH regions</dt><dd>349</dd></div>
+        <div><dt>GECCO predictions</dt><dd>230</dd></div>
+        <div><dt>Conserved phenazine-associated loci</dt><dd>14</dd></div>
+      </dl>
+    </section>
+    <section>
+      <h2>From bacterial communication to evolutionary diversification</h2>
+      <div class="themes">
+        <div><h3>Genomic diversity and evolutionary relationships</h3>
+          <p>Genome-based taxonomy and conserved-marker phylogenomics establish the evolutionary framework for investigating functional diversity across <i>P. chlororaphis</i> and related <i>Pseudomonas</i> lineages.</p>
+          <a href="report.html#genomic-diversity">Explore genomic diversity</a></div>
+        <div><h3>Talking and listening: the diversity of bacterial communication</h3>
+          <p>The identification of three principal LuxI/LuxR signaling families and ten additional dual-domain LuxR candidates reveals contrasting communication architectures among the investigated genomes.</p></div>
+        <div><h3>Responding: specialized-metabolite biosynthesis</h3>
+          <p>Complementary genome-mining approaches, reference-guided gene characterization and comparative synteny reveal the diversity and genomic organization of phenazine, pyrrolnitrin, resorcinol, cyclic lipopeptide and other specialized-metabolite pathways.</p></div>
+        <div><h3>Regulatory architecture and evolutionary diversification</h3>
+          <p>Comparative analyses of signaling proteins, biosynthetic genes and upstream regulatory DNA reveal contrasting evolutionary histories within structurally conserved phenazine-associated neighborhoods.</p>
+          <a href="report.html#regulatory-architecture">Explore regulatory architecture</a></div>
+      </div>
+    </section>
+    <section>
+      <h2>Three strains, three evolutionary stories</h2>
+      <p>Conserved genomic organization does not necessarily imply a shared evolutionary history. Three strains provide particularly informative examples of this observation.</p>
+      <p><strong>DSM 19603ᵀ — Signaling evolution.</strong> Strongly supported evolutionary discordance between the PhzI synthase and the species phylogeny.</p>
+      <p><strong>DSM 50083ᵀ — Biosynthetic evolution.</strong> Strongly supported evolutionary discordance between the phenazine biosynthetic core and the species phylogeny, associated with the distribution of PhzH-like modification machinery.</p>
+      <p><strong>B25 — Signaling and regulatory variation.</strong> A shorter annotated PhzI and upstream regulatory variation accompany an ordered phenazine core, raising questions about the relationship between genomic variation and previously reported phenazine non-detection under specific growth conditions.</p>
+      <a class="art" href="assets/three-focal-strains.png"><img src="assets/three-focal-strains.png" width="1774" height="887" loading="lazy" alt="Comparison of the supported splits in DSM 19603 and DSM 50083, and the shorter annotated PhzI and upstream variant in B25."></a>
+      <p><a href="report.html#case-studies">Discover the three focal investigations</a></p>
+    </section>
+    <section>
+      <h2>Explore the interactive genomic atlas</h2>
+      <p>The comparative synteny atlas enables direct exploration of gene organization, protein similarities and biosynthetic diversity across six genomic neighborhood families.</p>
+      <ul class="atlas-cards">
+        <li><a href="assets/phenazine-clinker.html"><img src="assets/atlas-phenazine.png" width="730" height="245" loading="lazy" alt=""><span>PhzIR-associated phenazine loci</span></a></li>
+        <li><a href="assets/pyrrolnitrin-clinker.html"><img src="assets/atlas-pyrrolnitrin.png" width="730" height="245" loading="lazy" alt=""><span>Pyrrolnitrin biosynthesis</span></a></li>
+        <li><a href="assets/resorcinol-clinker.html"><img src="assets/atlas-resorcinol.png" width="730" height="245" loading="lazy" alt=""><span>Dialkylresorcinol biosynthesis</span></a></li>
+        <li><a href="assets/lipopeptide-clinker.html"><img src="assets/atlas-lipopeptide.png" width="730" height="245" loading="lazy" alt=""><span>Cyclic lipopeptide synthetase architectures</span></a></li>
+        <li><a href="assets/hybrid-clinker.html"><img src="assets/atlas-hybrid.png" width="730" height="218" loading="lazy" alt=""><span>B25 hybrid biosynthetic locus</span></a></li>
+        <li><a href="assets/accessory-clinker.html"><img src="assets/atlas-accessory.png" width="730" height="245" loading="lazy" alt=""><span>Conserved five-protein genomic neighborhood</span></a></li>
+      </ul>
+      <p class="links"><a href="assets/phenazine-clinker.html">Open the phenazine atlas</a><a href="evidence.html#synteny-atlas">Explore all six comparisons</a></p>
+    </section>
+    <section>
+      <h2>An integrated computational investigation</h2>
+      <p>The analytical framework combines genome-wide characterization with detailed molecular and evolutionary comparisons, connecting taxonomic relationships, quorum-sensing repertoires, biosynthetic pathways and regulatory sequences.</p>
+      <a class="art" href="assets/analytical-framework.png"><img src="assets/analytical-framework.png" width="1536" height="1024" loading="lazy" alt="Analytical framework tracing genome selection through protein and cluster identification to evolutionary and regulatory comparisons."></a>
+      <p>The complete scientific report is accompanied by methodological descriptions, comparative data, evolutionary trees, software information and selected computational resources.</p>
+      <p class="links"><a href="report.html">Read the scientific report</a><a href="evidence.html">Computational methods and evidence</a></p>
+    </section>
+    <section>
+      <h2>Beyond comparative genomics</h2>
+      <p>The completed investigation establishes a foundation for exploring the broader ecological significance of bacterial communication and specialized metabolism.</p>
+      <p>Future research will investigate plant-associated functions, root colonization, microbial competition, environmental adaptation and metabolic diversity, extending the comparative framework toward population-scale genomics, biosynthetic and regulatory evolution, and multi-omics integration.</p>
+      <p>The long-term ambition is to connect genomic diversity with microbial function and ecological behavior, generating new opportunities for experimental validation and interdisciplinary collaboration in microbial biotechnology.</p>
+      <a class="art" href="assets/research-roadmap.png"><img src="assets/research-roadmap.png" width="1672" height="941" loading="lazy" alt="Research roadmap from HPC validation and ecological genomics of the reference panel to population-scale and multi-omics investigations."></a>
+      <p><a href="roadmap.html">Explore the research perspectives</a></p>
+    </section>
+  </main>
+</body>
+</html>

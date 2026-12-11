@@ -1,0 +1,15 @@
+relationship	members	support17	original19_support	filtered19_support	original19_sh_alrt	original19_ufboot	filtered19_sh_alrt	filtered19_ufboot	delta_sh_alrt	delta_ufboot	original19_consensus_ufboot	filtered19_consensus_ufboot	topology_status
+DSM 50083 + phenazini	DSM 50083 | 30-84 | S1Bt23 | ATCC 15926	100/100	100/100	100/100	100	100	100	100	0.0	0.0	100	100	retained
+Phenazini	30-84 | S1Bt23 | ATCC 15926	100/100	100/100	100/100	100	100	100	100	0.0	0.0	100	100	retained
+PA23 / DSM 6698	PA23 | DSM 6698	100/100	100/100	100/100	100	100	100	100	0.0	0.0	100	100	retained
+14D6 / MAFF 302030	14D6 | MAFF 302030	100/100	100/100	100/100	100	100	100	100	0.0	0.0	100	100	retained
+PCL1601 / PCL1606	PCL1601 | PCL1606	100/100	100/100	100/100	100	100	100	100	0.0	0.0	100	100	retained
+PCL1391 / PCL1607	PCL1391 | PCL1607	100/100	100/100	100/100	100	100	100	100	0.0	0.0	100	100	retained
+All three piscium	PCL1391 | PCL1607 | DSM 21509	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	absent_both
+All three aurantiaca	JD37 | StFRB508 | DSM 19603	99.5/100	99.6/100	99.9/100	99.6	100	99.9	100	0.3	0.0	100	100	retained
+DSM 19603 / JD37	DSM 19603 | JD37	8.8/54	NA	NA	NA	NA	NA	NA	NA	NA	39	41	absent_both
+JD37 / StFRB508	JD37 | StFRB508	NA	6.6/37	9.5/35	6.6	37	9.5	35	2.9	-2.0	NA	NA	retained
+Aureofaciens-associated + aurantiaca	PA23 | DSM 6698 | JD37 | StFRB508 | DSM 19603	92/93	55.4/72	58.4/70	55.4	72	58.4	70	3.0	-2.0	72	70	retained
+B25 + five-genome group	B25 | PA23 | DSM 6698 | JD37 | StFRB508 | DSM 19603	100/100	100/100	100/100	100	100	100	100	0.0	0.0	100	100	retained
+DSM 21509 + B25/five-genome group	DSM 21509 | B25 | PA23 | DSM 6698 | JD37 | StFRB508 | DSM 19603	33.2/49	86.1/73	86.1/79	86.1	73	86.1	79	0.0	6.0	73	79	retained
+Piscium + B25/five-genome neighborhood	PCL1391 | PCL1607 | DSM 21509 | B25 | PA23 | DSM 6698 | JD37 | StFRB508 | DSM 19603	97.9/68	98.4/84	98.8/89	98.4	84	98.8	89	0.4	5.0	84	89	retained

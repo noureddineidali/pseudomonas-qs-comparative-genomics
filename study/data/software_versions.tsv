@@ -1,0 +1,30 @@
+environment	software	recorded_version
+pchlor-genomics	ncbi-datasets-cli	18.39.0
+pchlor-genomics	FastANI	1.34
+pchlor-anib	pyANI	0.2.13.1
+pchlor-anib	BLAST+	2.17.0
+pchlor-genomics	GToTree	1.8.10
+pchlor-genomics	IQ-TREE	3.1.4
+pchlor-genomics	HMMER	3.4
+pchlor-genomics	MUSCLE	5.1.linux64
+pchlor-genomics	trimAl	1.5.rev1
+pchlor-genomics	Prodigal	2.6.3
+pchlor-genomics	GNU Parallel	20260922
+pchlor-trees	R	4.5.3
+pchlor-trees	ape	5.8.1
+pchlor-trees	ggtree	4.0.5
+pchlor-trees	ggtreeExtra	1.20.1
+pchlor-trees	ggplot2	4.0.3
+pchlor-trees	ggrepel	0.9.8
+pchlor-trees	svglite	2.2.2
+pchlor-trees	ragg	1.5.2
+pchlor-trees	digest	0.6.39
+pchlor-trees	jsonlite	2.0.0
+pchlor-trees	patchwork	1.3.2
+pchlor-trees	gtable	0.3.6
+pchlor-trees	systemfonts	1.3.2
+pchlor-trees	dplyr	1.2.1
+pchlor-genomics	SeqKit	2.14.0
+Python plotting	Python (plotting)	3.13.0
+Python plotting	NumPy	2.3.2
+Python plotting	Matplotlib	3.10.5

@@ -1,0 +1,10 @@
+strain1	strain2	role	query	target	method	paired_aa	identity_pct	query_coverage_pct	target_coverage_pct
+B25	Burkholderia reference	necJ	BDODJN_03726	necJ	global BLOSUM62	246	40.65	91.791	96.094
+B25	Burkholderia reference	necI	BDODJN_03728	necI	global BLOSUM62	465	55.914	98.309	99.785
+B25	Burkholderia reference	necH	BDODJN_03729	necH	global BLOSUM62	3751	60.597	98.374	95.811
+B25	Burkholderia reference	necG	BDODJN_03730	necG	global BLOSUM62	2330	61.373	98.52	94.754
+B25	Burkholderia reference	necF	BDODJN_03731	necF	global BLOSUM62	5980	60.819	98.696	94.921
+B25	Burkholderia reference	necE	BDODJN_03732	necE	global BLOSUM62	2597	57.258	97.926	91.832
+B25	Burkholderia reference	necD	BDODJN_03733	necD	global BLOSUM62	1257	60.382	96.916	95.881
+B25	Burkholderia reference	necC	BDODJN_03734	necC	global BLOSUM62	1761	59.909	98.6	94.728
+B25	Burkholderia reference	necB	BDODJN_03735	necB	global BLOSUM62	620	61.452	99.042	98.257

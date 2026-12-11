@@ -1,0 +1,9 @@
+tree	shared	RF	normalized_RF	projected14_only	refit13_only
+phzA	10	0	0.0	none	none
+phzB	10	0	0.0	none	none
+phzC	10	0	0.0	none	none
+phzD	9	2	0.1	JD37;PA23	DSM 19603;PA23
+phzE	9	2	0.1	30-84;ATCC 15926	ATCC 15926;S1Bt23
+phzF	8	4	0.2	DSM 21509;DSM 50083;PCL1391;PCL1607 | DSM 21509;PCL1391;PCL1607	DSM 21509;PCL1391;PCL1601;PCL1607 | DSM 21509;PCL1601
+phzG	10	0	0.0	none	none
+concatenated	10	0	0.0	none	none

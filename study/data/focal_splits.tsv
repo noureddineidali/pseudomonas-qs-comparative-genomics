@@ -1,0 +1,17 @@
+focal_strain	relationship	split_side	source	support	qualified
+DSM 19603	Species grouping	DSM 19603;JD37;StFRB508	species	99.6/100	True
+DSM 19603	Species grouping	DSM 19603;JD37;StFRB508	PhzI	—	False
+DSM 19603	Species grouping	DSM 19603;JD37;StFRB508	PhzR	—	False
+DSM 19603	Species grouping	DSM 19603;JD37;StFRB508	concatenated	85/77	False
+DSM 19603	PhzI grouping	DSM 19603;DSM 6698;PA23	species	—	False
+DSM 19603	PhzI grouping	DSM 19603;DSM 6698;PA23	PhzI	91.8/96	True
+DSM 19603	PhzI grouping	DSM 19603;DSM 6698;PA23	PhzR	—	False
+DSM 19603	PhzI grouping	DSM 19603;DSM 6698;PA23	concatenated	—	False
+DSM 50083	Species grouping	30-84;ATCC 15926;DSM 50083;S1Bt23	species	100/100	True
+DSM 50083	Species grouping	30-84;ATCC 15926;DSM 50083;S1Bt23	PhzI	75/84	False
+DSM 50083	Species grouping	30-84;ATCC 15926;DSM 50083;S1Bt23	PhzR	69.6/60	False
+DSM 50083	Species grouping	30-84;ATCC 15926;DSM 50083;S1Bt23	concatenated	—	False
+DSM 50083	Five PhzH genomes	DSM 21509;DSM 50083;PCL1391;PCL1601;PCL1607	species	—	False
+DSM 50083	Five PhzH genomes	DSM 21509;DSM 50083;PCL1391;PCL1601;PCL1607	PhzI	—	False
+DSM 50083	Five PhzH genomes	DSM 21509;DSM 50083;PCL1391;PCL1601;PCL1607	PhzR	—	False
+DSM 50083	Five PhzH genomes	DSM 21509;DSM 50083;PCL1391;PCL1601;PCL1607	concatenated	100/100	True

@@ -1,0 +1,49 @@
+dataset	tree	reference	taxa	tree_splits	reference_splits	shared	RF	normalized_RF	jointly_supported_shared	jointly_supported_conflicts	conflict_sides
+full	phzA	species	14	11	11	4	14	0.6364	0	1	DSM 21509;DSM 50083;PCL1391;PCL1601;PCL1607 vs 30-84;ATCC 15926;DSM 50083;S1Bt23
+full	phzA	PhzI	14	11	11	5	12	0.5455	0	0	none
+full	phzA	PhzR	14	11	11	6	10	0.4545	0	0	none
+full	phzB	species	14	11	11	2	18	0.8182	0	0	none
+full	phzB	PhzI	14	11	11	4	14	0.6364	0	0	none
+full	phzB	PhzR	14	11	11	3	16	0.7273	0	0	none
+full	phzC	species	14	11	11	5	12	0.5455	0	0	none
+full	phzC	PhzI	14	11	11	4	14	0.6364	0	1	DSM 19603;JD37 vs DSM 19603;DSM 6698;PA23
+full	phzC	PhzR	14	11	11	6	10	0.4545	0	0	none
+full	phzD	species	14	11	11	3	16	0.7273	1	0	none
+full	phzD	PhzI	14	11	11	5	12	0.5455	0	0	none
+full	phzD	PhzR	14	11	11	6	10	0.4545	1	0	none
+full	phzE	species	14	11	11	6	10	0.4545	1	0	none
+full	phzE	PhzI	14	11	11	6	10	0.4545	0	0	none
+full	phzE	PhzR	14	11	11	6	10	0.4545	0	0	none
+full	phzF	species	14	11	11	4	14	0.6364	0	1	DSM 21509;DSM 50083;PCL1391;PCL1601;PCL1607 vs 30-84;ATCC 15926;DSM 50083;S1Bt23
+full	phzF	PhzI	14	11	11	6	10	0.4545	0	0	none
+full	phzF	PhzR	14	11	11	7	8	0.3636	0	0	none
+full	phzG	species	14	11	11	3	16	0.7273	2	1	DSM 21509;DSM 50083;PCL1391;PCL1601;PCL1607 vs 30-84;ATCC 15926;DSM 50083;S1Bt23
+full	phzG	PhzI	14	11	11	5	12	0.5455	0	0	none
+full	phzG	PhzR	14	11	11	5	12	0.5455	1	0	none
+full	concatenated	species	14	11	11	8	6	0.2727	2	1	DSM 21509;DSM 50083;PCL1391;PCL1601;PCL1607 vs 30-84;ATCC 15926;DSM 50083;S1Bt23
+full	concatenated	PhzI	14	11	11	6	10	0.4545	0	0	none
+full	concatenated	PhzR	14	11	11	6	10	0.4545	1	0	none
+without_B25	phzA	species	13	10	10	5	10	0.5	0	1	DSM 21509;DSM 50083;PCL1391;PCL1601;PCL1607 vs 30-84;ATCC 15926;DSM 50083;S1Bt23
+without_B25	phzA	PhzI	13	10	10	5	10	0.5	0	0	none
+without_B25	phzA	PhzR	13	10	10	6	8	0.4	0	0	none
+without_B25	phzB	species	13	10	10	3	14	0.7	0	0	none
+without_B25	phzB	PhzI	13	10	10	5	10	0.5	0	0	none
+without_B25	phzB	PhzR	13	10	10	4	12	0.6	0	0	none
+without_B25	phzC	species	13	10	10	5	10	0.5	0	0	none
+without_B25	phzC	PhzI	13	10	10	4	12	0.6	0	0	none
+without_B25	phzC	PhzR	13	10	10	6	8	0.4	0	0	none
+without_B25	phzD	species	13	10	10	5	10	0.5	0	0	none
+without_B25	phzD	PhzI	13	10	10	7	6	0.3	0	0	none
+without_B25	phzD	PhzR	13	10	10	7	6	0.3	0	0	none
+without_B25	phzE	species	13	10	10	7	6	0.3	2	0	none
+without_B25	phzE	PhzI	13	10	10	5	10	0.5	0	0	none
+without_B25	phzE	PhzR	13	10	10	5	10	0.5	1	0	none
+without_B25	phzF	species	13	10	10	3	14	0.7	0	1	DSM 21509;DSM 50083;PCL1391;PCL1601;PCL1607 vs 30-84;ATCC 15926;DSM 50083;S1Bt23
+without_B25	phzF	PhzI	13	10	10	4	12	0.6	0	0	none
+without_B25	phzF	PhzR	13	10	10	5	10	0.5	0	0	none
+without_B25	phzG	species	13	10	10	3	14	0.7	1	1	DSM 21509;DSM 50083;PCL1391;PCL1601;PCL1607 vs 30-84;ATCC 15926;DSM 50083;S1Bt23
+without_B25	phzG	PhzI	13	10	10	5	10	0.5	0	0	none
+without_B25	phzG	PhzR	13	10	10	5	10	0.5	0	0	none
+without_B25	concatenated	species	13	10	10	7	6	0.3	2	1	DSM 21509;DSM 50083;PCL1391;PCL1601;PCL1607 vs 30-84;ATCC 15926;DSM 50083;S1Bt23
+without_B25	concatenated	PhzI	13	10	10	5	10	0.5	0	0	none
+without_B25	concatenated	PhzR	13	10	10	5	10	0.5	1	0	none

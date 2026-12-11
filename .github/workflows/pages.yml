@@ -1,0 +1,32 @@
+name: Deploy study to GitHub Pages
+
+on: workflow_dispatch
+
+permissions:
+  contents: read
+  pages: write
+  id-token: write
+
+jobs:
+  deploy:
+    runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - uses: actions/checkout@v6
+      - uses: actions/configure-pages@v5
+      - name: Prepare the approved site files
+        shell: bash
+        run: |
+          mkdir -p "$RUNNER_TEMP/site"
+          while IFS= read -r path; do
+            [[ "$path" == study/* ]] || continue
+            install -D -m 644 "$path" "$RUNNER_TEMP/site/${path#study/}"
+          done < release-files.txt
+          test -s "$RUNNER_TEMP/site/index.html"
+      - uses: actions/upload-pages-artifact@v4
+        with:
+          path: ${{ runner.temp }}/site
+      - id: deployment
+        uses: actions/deploy-pages@v4
